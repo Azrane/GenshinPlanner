@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "game_version": "7.3.0",
-  "source_commit": "ea9e30934a772cd8c63c4dd7ddb5620e2f63ab72",
+  "source_commit": "663f2f3ea151be236d223b7fc3860df101edfac4",
   "materials": [
     {
       "id": 202,
@@ -18,441 +18,504 @@
         5,
         6
       ],
-      "group": "Mora"
+      "group": "Mora",
+      "rank": 10
     },
     {
       "id": 100021,
       "name": "Wolfhook",
       "icon": "UI_ItemIcon_100021",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100022,
       "name": "Valberry",
       "icon": "UI_ItemIcon_100022",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100023,
       "name": "Cecilia",
       "icon": "UI_ItemIcon_100023",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100024,
       "name": "Windwheel Aster",
       "icon": "UI_ItemIcon_100024",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100025,
       "name": "Philanemo Mushroom",
       "icon": "UI_ItemIcon_100025",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100027,
       "name": "Jueyun Chili",
       "icon": "UI_ItemIcon_100027",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100028,
       "name": "Noctilucous Jade",
       "icon": "UI_ItemIcon_100028",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100029,
       "name": "Silk Flower",
       "icon": "UI_ItemIcon_100029",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100030,
       "name": "Glaze Lily",
       "icon": "UI_ItemIcon_100030",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100031,
       "name": "Qingxin",
       "icon": "UI_ItemIcon_100031",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100033,
       "name": "Starconch",
       "icon": "UI_ItemIcon_100033",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100034,
       "name": "Violetgrass",
       "icon": "UI_ItemIcon_100034",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 100055,
       "name": "Small Lamp Grass",
       "icon": "UI_ItemIcon_100055",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100056,
       "name": "Calla Lily",
       "icon": "UI_ItemIcon_100056",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100057,
       "name": "Dandelion Seed",
       "icon": "UI_ItemIcon_100057",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 100058,
       "name": "Cor Lapis",
       "icon": "UI_ItemIcon_100058",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 101201,
       "name": "Onikabuto",
       "icon": "UI_ItemIcon_101201",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101202,
       "name": "Sakura Bloom",
       "icon": "UI_ItemIcon_101202",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101203,
       "name": "Crystal Marrow",
       "icon": "UI_ItemIcon_101203",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101204,
       "name": "Dendrobium",
       "icon": "UI_ItemIcon_101204",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101205,
       "name": "Naku Weed",
       "icon": "UI_ItemIcon_101205",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101206,
       "name": "Sea Ganoderma",
       "icon": "UI_ItemIcon_101206",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101207,
       "name": "Sango Pearl",
       "icon": "UI_ItemIcon_101207",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101208,
       "name": "Amakumo Fruit",
       "icon": "UI_ItemIcon_101208",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101209,
       "name": "Fluorescent Fungus",
       "icon": "UI_ItemIcon_101209",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30313
     },
     {
       "id": 101213,
       "name": "Rukkhashava Mushrooms",
       "icon": "UI_ItemIcon_101213",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101214,
       "name": "Padisarah",
       "icon": "UI_ItemIcon_101214",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101215,
       "name": "Nilotpala Lotus",
       "icon": "UI_ItemIcon_101215",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101217,
       "name": "Kalpalata Lotus",
       "icon": "UI_ItemIcon_101217",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101220,
       "name": "Henna Berry",
       "icon": "UI_ItemIcon_101220",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101222,
       "name": "Sand Grease Pupa",
       "icon": "UI_ItemIcon_101222",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101223,
       "name": "Mourning Flower",
       "icon": "UI_ItemIcon_101223",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101224,
       "name": "Trishiraite",
       "icon": "UI_ItemIcon_101224",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101225,
       "name": "Scarab",
       "icon": "UI_ItemIcon_101225",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30314
     },
     {
       "id": 101232,
       "name": "Beryl Conch",
       "icon": "UI_ItemIcon_101232",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101233,
       "name": "Romaritime Flower",
       "icon": "UI_ItemIcon_101233",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101235,
       "name": "Lumidouce Bell",
       "icon": "UI_ItemIcon_101235",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101236,
       "name": "Rainbow Rose",
       "icon": "UI_ItemIcon_101236",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101237,
       "name": "Lumitoile",
       "icon": "UI_ItemIcon_101237",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101238,
       "name": "Lakelight Lily",
       "icon": "UI_ItemIcon_101238",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101239,
       "name": "Subdetection Unit",
       "icon": "UI_ItemIcon_101239",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101240,
       "name": "Spring of the First Dewdrop",
       "icon": "UI_ItemIcon_101240",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30315
     },
     {
       "id": 101241,
       "name": "Clearwater Jade",
       "icon": "UI_ItemIcon_101241",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30312
     },
     {
       "id": 101247,
       "name": "Sprayfeather Gill",
       "icon": "UI_ItemIcon_101247",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101248,
       "name": "Brilliant Chrysanthemum",
       "icon": "UI_ItemIcon_101248",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101249,
       "name": "Quenepa Berry",
       "icon": "UI_ItemIcon_101249",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101250,
       "name": "Saurian Claw Succulent",
       "icon": "UI_ItemIcon_101250",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101252,
       "name": "Glowing Hornshroom",
       "icon": "UI_ItemIcon_101252",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101253,
       "name": "Withering Purpurbloom",
       "icon": "UI_ItemIcon_101253",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101254,
       "name": "Skysplit Gembloom",
       "icon": "UI_ItemIcon_101254",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101255,
       "name": "Dracolite",
       "icon": "UI_ItemIcon_101255",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30316
     },
     {
       "id": 101257,
       "name": "Portable Bearing",
       "icon": "UI_ItemIcon_101257",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30317
     },
     {
       "id": 101261,
       "name": "Frostlamp Flower",
       "icon": "UI_ItemIcon_101261",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30317
     },
     {
       "id": 101263,
       "name": "Moonfall Silver",
       "icon": "UI_ItemIcon_101263",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30317
     },
     {
       "id": 101268,
       "name": "Winter Icelea",
       "icon": "UI_ItemIcon_101266",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30317
     },
     {
       "id": 101269,
       "name": "Pine Amber",
       "icon": "UI_ItemIcon_101269",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30317
     },
     {
       "id": 101272,
       "name": "Etherwing Moth",
       "icon": "UI_ItemIcon_101272",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30311
     },
     {
       "id": 101273,
       "name": "Fairy Wormwood",
       "icon": "UI_ItemIcon_101273",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30318
     },
     {
       "id": 101274,
       "name": "Kristallfold",
       "icon": "UI_ItemIcon_101274",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30318
     },
     {
       "id": 101275,
       "name": "Frostfairy Flower",
       "icon": "UI_ItemIcon_101275",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30318
     },
     {
       "id": 101276,
       "name": "Flockingweed",
       "icon": "UI_ItemIcon_101276",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30318
     },
     {
       "id": 101277,
       "name": "Golden Fern",
       "icon": "UI_ItemIcon_101277",
       "rarity": 0,
-      "kind": "local_specialty"
+      "kind": "local_specialty",
+      "rank": 30318
     },
     {
       "id": 104001,
@@ -461,7 +524,8 @@
       "rarity": 2,
       "kind": "char_exp_book",
       "exp": 1000,
-      "group": "Character EXP"
+      "group": "Character EXP",
+      "rank": 100
     },
     {
       "id": 104002,
@@ -470,7 +534,8 @@
       "rarity": 3,
       "kind": "char_exp_book",
       "exp": 5000,
-      "group": "Character EXP"
+      "group": "Character EXP",
+      "rank": 100
     },
     {
       "id": 104003,
@@ -479,7 +544,8 @@
       "rarity": 4,
       "kind": "char_exp_book",
       "exp": 20000,
-      "group": "Character EXP"
+      "group": "Character EXP",
+      "rank": 100
     },
     {
       "id": 104011,
@@ -488,7 +554,8 @@
       "rarity": 1,
       "kind": "weapon_exp_ore",
       "exp": 400,
-      "group": "Weapon EXP"
+      "group": "Weapon EXP",
+      "rank": 5
     },
     {
       "id": 104012,
@@ -497,7 +564,8 @@
       "rarity": 2,
       "kind": "weapon_exp_ore",
       "exp": 2000,
-      "group": "Weapon EXP"
+      "group": "Weapon EXP",
+      "rank": 5
     },
     {
       "id": 104013,
@@ -506,7 +574,8 @@
       "rarity": 3,
       "kind": "weapon_exp_ore",
       "exp": 10000,
-      "group": "Weapon EXP"
+      "group": "Weapon EXP",
+      "rank": 5
     },
     {
       "id": 104101,
@@ -514,7 +583,8 @@
       "icon": "UI_ItemIcon_104101",
       "rarity": 2,
       "kind": "gem",
-      "group": "Traveler Gems"
+      "group": "Traveler Gems",
+      "rank": 12101
     },
     {
       "id": 104102,
@@ -522,7 +592,8 @@
       "icon": "UI_ItemIcon_104102",
       "rarity": 3,
       "kind": "gem",
-      "group": "Traveler Gems"
+      "group": "Traveler Gems",
+      "rank": 12101
     },
     {
       "id": 104103,
@@ -530,7 +601,8 @@
       "icon": "UI_ItemIcon_104103",
       "rarity": 4,
       "kind": "gem",
-      "group": "Traveler Gems"
+      "group": "Traveler Gems",
+      "rank": 12101
     },
     {
       "id": 104104,
@@ -538,7 +610,8 @@
       "icon": "UI_ItemIcon_104104",
       "rarity": 5,
       "kind": "gem",
-      "group": "Traveler Gems"
+      "group": "Traveler Gems",
+      "rank": 12101
     },
     {
       "id": 104111,
@@ -548,7 +621,8 @@
       "kind": "gem",
       "family": 104111,
       "tier": 0,
-      "group": "Pyro Gems"
+      "group": "Pyro Gems",
+      "rank": 12102
     },
     {
       "id": 104112,
@@ -558,7 +632,8 @@
       "kind": "gem",
       "family": 104111,
       "tier": 1,
-      "group": "Pyro Gems"
+      "group": "Pyro Gems",
+      "rank": 12102
     },
     {
       "id": 104113,
@@ -568,7 +643,8 @@
       "kind": "gem",
       "family": 104111,
       "tier": 2,
-      "group": "Pyro Gems"
+      "group": "Pyro Gems",
+      "rank": 12102
     },
     {
       "id": 104114,
@@ -578,7 +654,8 @@
       "kind": "gem",
       "family": 104111,
       "tier": 3,
-      "group": "Pyro Gems"
+      "group": "Pyro Gems",
+      "rank": 12102
     },
     {
       "id": 104121,
@@ -588,7 +665,8 @@
       "kind": "gem",
       "family": 104121,
       "tier": 0,
-      "group": "Hydro Gems"
+      "group": "Hydro Gems",
+      "rank": 12103
     },
     {
       "id": 104122,
@@ -598,7 +676,8 @@
       "kind": "gem",
       "family": 104121,
       "tier": 1,
-      "group": "Hydro Gems"
+      "group": "Hydro Gems",
+      "rank": 12103
     },
     {
       "id": 104123,
@@ -608,7 +687,8 @@
       "kind": "gem",
       "family": 104121,
       "tier": 2,
-      "group": "Hydro Gems"
+      "group": "Hydro Gems",
+      "rank": 12103
     },
     {
       "id": 104124,
@@ -618,7 +698,8 @@
       "kind": "gem",
       "family": 104121,
       "tier": 3,
-      "group": "Hydro Gems"
+      "group": "Hydro Gems",
+      "rank": 12103
     },
     {
       "id": 104131,
@@ -628,7 +709,8 @@
       "kind": "gem",
       "family": 104131,
       "tier": 0,
-      "group": "Dendro Gems"
+      "group": "Dendro Gems",
+      "rank": 12104
     },
     {
       "id": 104132,
@@ -638,7 +720,8 @@
       "kind": "gem",
       "family": 104131,
       "tier": 1,
-      "group": "Dendro Gems"
+      "group": "Dendro Gems",
+      "rank": 12104
     },
     {
       "id": 104133,
@@ -648,7 +731,8 @@
       "kind": "gem",
       "family": 104131,
       "tier": 2,
-      "group": "Dendro Gems"
+      "group": "Dendro Gems",
+      "rank": 12104
     },
     {
       "id": 104134,
@@ -658,7 +742,8 @@
       "kind": "gem",
       "family": 104131,
       "tier": 3,
-      "group": "Dendro Gems"
+      "group": "Dendro Gems",
+      "rank": 12104
     },
     {
       "id": 104141,
@@ -668,7 +753,8 @@
       "kind": "gem",
       "family": 104141,
       "tier": 0,
-      "group": "Electro Gems"
+      "group": "Electro Gems",
+      "rank": 12105
     },
     {
       "id": 104142,
@@ -678,7 +764,8 @@
       "kind": "gem",
       "family": 104141,
       "tier": 1,
-      "group": "Electro Gems"
+      "group": "Electro Gems",
+      "rank": 12105
     },
     {
       "id": 104143,
@@ -688,7 +775,8 @@
       "kind": "gem",
       "family": 104141,
       "tier": 2,
-      "group": "Electro Gems"
+      "group": "Electro Gems",
+      "rank": 12105
     },
     {
       "id": 104144,
@@ -698,7 +786,8 @@
       "kind": "gem",
       "family": 104141,
       "tier": 3,
-      "group": "Electro Gems"
+      "group": "Electro Gems",
+      "rank": 12105
     },
     {
       "id": 104151,
@@ -708,7 +797,8 @@
       "kind": "gem",
       "family": 104151,
       "tier": 0,
-      "group": "Anemo Gems"
+      "group": "Anemo Gems",
+      "rank": 12106
     },
     {
       "id": 104152,
@@ -718,7 +808,8 @@
       "kind": "gem",
       "family": 104151,
       "tier": 1,
-      "group": "Anemo Gems"
+      "group": "Anemo Gems",
+      "rank": 12106
     },
     {
       "id": 104153,
@@ -728,7 +819,8 @@
       "kind": "gem",
       "family": 104151,
       "tier": 2,
-      "group": "Anemo Gems"
+      "group": "Anemo Gems",
+      "rank": 12106
     },
     {
       "id": 104154,
@@ -738,7 +830,8 @@
       "kind": "gem",
       "family": 104151,
       "tier": 3,
-      "group": "Anemo Gems"
+      "group": "Anemo Gems",
+      "rank": 12106
     },
     {
       "id": 104161,
@@ -748,7 +841,8 @@
       "kind": "gem",
       "family": 104161,
       "tier": 0,
-      "group": "Cryo Gems"
+      "group": "Cryo Gems",
+      "rank": 12107
     },
     {
       "id": 104162,
@@ -758,7 +852,8 @@
       "kind": "gem",
       "family": 104161,
       "tier": 1,
-      "group": "Cryo Gems"
+      "group": "Cryo Gems",
+      "rank": 12107
     },
     {
       "id": 104163,
@@ -768,7 +863,8 @@
       "kind": "gem",
       "family": 104161,
       "tier": 2,
-      "group": "Cryo Gems"
+      "group": "Cryo Gems",
+      "rank": 12107
     },
     {
       "id": 104164,
@@ -778,7 +874,8 @@
       "kind": "gem",
       "family": 104161,
       "tier": 3,
-      "group": "Cryo Gems"
+      "group": "Cryo Gems",
+      "rank": 12107
     },
     {
       "id": 104171,
@@ -788,7 +885,8 @@
       "kind": "gem",
       "family": 104171,
       "tier": 0,
-      "group": "Geo Gems"
+      "group": "Geo Gems",
+      "rank": 12108
     },
     {
       "id": 104172,
@@ -798,7 +896,8 @@
       "kind": "gem",
       "family": 104171,
       "tier": 1,
-      "group": "Geo Gems"
+      "group": "Geo Gems",
+      "rank": 12108
     },
     {
       "id": 104173,
@@ -808,7 +907,8 @@
       "kind": "gem",
       "family": 104171,
       "tier": 2,
-      "group": "Geo Gems"
+      "group": "Geo Gems",
+      "rank": 12108
     },
     {
       "id": 104174,
@@ -818,14 +918,16 @@
       "kind": "gem",
       "family": 104171,
       "tier": 3,
-      "group": "Geo Gems"
+      "group": "Geo Gems",
+      "rank": 12108
     },
     {
       "id": 104201,
       "name": "Dust of Azoth",
       "icon": "UI_ItemIcon_104201",
       "rarity": 2,
-      "kind": "catalyst"
+      "kind": "catalyst",
+      "rank": 410011
     },
     {
       "id": 104301,
@@ -840,7 +942,8 @@
         3,
         6
       ],
-      "group": "Freedom"
+      "group": "Freedom",
+      "rank": 13101
     },
     {
       "id": 104302,
@@ -855,7 +958,8 @@
         3,
         6
       ],
-      "group": "Freedom"
+      "group": "Freedom",
+      "rank": 13101
     },
     {
       "id": 104303,
@@ -870,7 +974,8 @@
         3,
         6
       ],
-      "group": "Freedom"
+      "group": "Freedom",
+      "rank": 13101
     },
     {
       "id": 104304,
@@ -885,7 +990,8 @@
         4,
         6
       ],
-      "group": "Resistance"
+      "group": "Resistance",
+      "rank": 13102
     },
     {
       "id": 104305,
@@ -900,7 +1006,8 @@
         4,
         6
       ],
-      "group": "Resistance"
+      "group": "Resistance",
+      "rank": 13102
     },
     {
       "id": 104306,
@@ -915,7 +1022,8 @@
         4,
         6
       ],
-      "group": "Resistance"
+      "group": "Resistance",
+      "rank": 13102
     },
     {
       "id": 104307,
@@ -930,7 +1038,8 @@
         5,
         6
       ],
-      "group": "Ballad"
+      "group": "Ballad",
+      "rank": 13103
     },
     {
       "id": 104308,
@@ -945,7 +1054,8 @@
         5,
         6
       ],
-      "group": "Ballad"
+      "group": "Ballad",
+      "rank": 13103
     },
     {
       "id": 104309,
@@ -960,7 +1070,8 @@
         5,
         6
       ],
-      "group": "Ballad"
+      "group": "Ballad",
+      "rank": 13103
     },
     {
       "id": 104310,
@@ -975,7 +1086,8 @@
         3,
         6
       ],
-      "group": "Prosperity"
+      "group": "Prosperity",
+      "rank": 13104
     },
     {
       "id": 104311,
@@ -990,7 +1102,8 @@
         3,
         6
       ],
-      "group": "Prosperity"
+      "group": "Prosperity",
+      "rank": 13104
     },
     {
       "id": 104312,
@@ -1005,7 +1118,8 @@
         3,
         6
       ],
-      "group": "Prosperity"
+      "group": "Prosperity",
+      "rank": 13104
     },
     {
       "id": 104313,
@@ -1020,7 +1134,8 @@
         4,
         6
       ],
-      "group": "Diligence"
+      "group": "Diligence",
+      "rank": 13105
     },
     {
       "id": 104314,
@@ -1035,7 +1150,8 @@
         4,
         6
       ],
-      "group": "Diligence"
+      "group": "Diligence",
+      "rank": 13105
     },
     {
       "id": 104315,
@@ -1050,7 +1166,8 @@
         4,
         6
       ],
-      "group": "Diligence"
+      "group": "Diligence",
+      "rank": 13105
     },
     {
       "id": 104316,
@@ -1065,7 +1182,8 @@
         5,
         6
       ],
-      "group": "Gold"
+      "group": "Gold",
+      "rank": 13106
     },
     {
       "id": 104317,
@@ -1080,7 +1198,8 @@
         5,
         6
       ],
-      "group": "Gold"
+      "group": "Gold",
+      "rank": 13106
     },
     {
       "id": 104318,
@@ -1095,14 +1214,16 @@
         5,
         6
       ],
-      "group": "Gold"
+      "group": "Gold",
+      "rank": 13106
     },
     {
       "id": 104319,
       "name": "Crown of Insight",
       "icon": "UI_ItemIcon_104319",
       "rarity": 5,
-      "kind": "crown"
+      "kind": "crown",
+      "rank": 14101
     },
     {
       "id": 104320,
@@ -1117,7 +1238,8 @@
         3,
         6
       ],
-      "group": "Transience"
+      "group": "Transience",
+      "rank": 13107
     },
     {
       "id": 104321,
@@ -1132,7 +1254,8 @@
         3,
         6
       ],
-      "group": "Transience"
+      "group": "Transience",
+      "rank": 13107
     },
     {
       "id": 104322,
@@ -1147,7 +1270,8 @@
         3,
         6
       ],
-      "group": "Transience"
+      "group": "Transience",
+      "rank": 13107
     },
     {
       "id": 104323,
@@ -1162,7 +1286,8 @@
         4,
         6
       ],
-      "group": "Elegance"
+      "group": "Elegance",
+      "rank": 13108
     },
     {
       "id": 104324,
@@ -1177,7 +1302,8 @@
         4,
         6
       ],
-      "group": "Elegance"
+      "group": "Elegance",
+      "rank": 13108
     },
     {
       "id": 104325,
@@ -1192,7 +1318,8 @@
         4,
         6
       ],
-      "group": "Elegance"
+      "group": "Elegance",
+      "rank": 13108
     },
     {
       "id": 104326,
@@ -1207,7 +1334,8 @@
         5,
         6
       ],
-      "group": "Light"
+      "group": "Light",
+      "rank": 13109
     },
     {
       "id": 104327,
@@ -1222,7 +1350,8 @@
         5,
         6
       ],
-      "group": "Light"
+      "group": "Light",
+      "rank": 13109
     },
     {
       "id": 104328,
@@ -1237,7 +1366,8 @@
         5,
         6
       ],
-      "group": "Light"
+      "group": "Light",
+      "rank": 13109
     },
     {
       "id": 104329,
@@ -1252,7 +1382,8 @@
         3,
         6
       ],
-      "group": "Admonition"
+      "group": "Admonition",
+      "rank": 13110
     },
     {
       "id": 104330,
@@ -1267,7 +1398,8 @@
         3,
         6
       ],
-      "group": "Admonition"
+      "group": "Admonition",
+      "rank": 13110
     },
     {
       "id": 104331,
@@ -1282,7 +1414,8 @@
         3,
         6
       ],
-      "group": "Admonition"
+      "group": "Admonition",
+      "rank": 13110
     },
     {
       "id": 104332,
@@ -1297,7 +1430,8 @@
         4,
         6
       ],
-      "group": "Ingenuity"
+      "group": "Ingenuity",
+      "rank": 13111
     },
     {
       "id": 104333,
@@ -1312,7 +1446,8 @@
         4,
         6
       ],
-      "group": "Ingenuity"
+      "group": "Ingenuity",
+      "rank": 13111
     },
     {
       "id": 104334,
@@ -1327,7 +1462,8 @@
         4,
         6
       ],
-      "group": "Ingenuity"
+      "group": "Ingenuity",
+      "rank": 13111
     },
     {
       "id": 104335,
@@ -1342,7 +1478,8 @@
         5,
         6
       ],
-      "group": "Praxis"
+      "group": "Praxis",
+      "rank": 13112
     },
     {
       "id": 104336,
@@ -1357,7 +1494,8 @@
         5,
         6
       ],
-      "group": "Praxis"
+      "group": "Praxis",
+      "rank": 13112
     },
     {
       "id": 104337,
@@ -1372,7 +1510,8 @@
         5,
         6
       ],
-      "group": "Praxis"
+      "group": "Praxis",
+      "rank": 13112
     },
     {
       "id": 104338,
@@ -1387,7 +1526,8 @@
         3,
         6
       ],
-      "group": "Equity"
+      "group": "Equity",
+      "rank": 13113
     },
     {
       "id": 104339,
@@ -1402,7 +1542,8 @@
         3,
         6
       ],
-      "group": "Equity"
+      "group": "Equity",
+      "rank": 13113
     },
     {
       "id": 104340,
@@ -1417,7 +1558,8 @@
         3,
         6
       ],
-      "group": "Equity"
+      "group": "Equity",
+      "rank": 13113
     },
     {
       "id": 104341,
@@ -1432,7 +1574,8 @@
         4,
         6
       ],
-      "group": "Justice"
+      "group": "Justice",
+      "rank": 13114
     },
     {
       "id": 104342,
@@ -1447,7 +1590,8 @@
         4,
         6
       ],
-      "group": "Justice"
+      "group": "Justice",
+      "rank": 13114
     },
     {
       "id": 104343,
@@ -1462,7 +1606,8 @@
         4,
         6
       ],
-      "group": "Justice"
+      "group": "Justice",
+      "rank": 13114
     },
     {
       "id": 104344,
@@ -1477,7 +1622,8 @@
         5,
         6
       ],
-      "group": "Order"
+      "group": "Order",
+      "rank": 13115
     },
     {
       "id": 104345,
@@ -1492,7 +1638,8 @@
         5,
         6
       ],
-      "group": "Order"
+      "group": "Order",
+      "rank": 13115
     },
     {
       "id": 104346,
@@ -1507,7 +1654,8 @@
         5,
         6
       ],
-      "group": "Order"
+      "group": "Order",
+      "rank": 13115
     },
     {
       "id": 104347,
@@ -1522,7 +1670,8 @@
         3,
         6
       ],
-      "group": "Contention"
+      "group": "Contention",
+      "rank": 13116
     },
     {
       "id": 104348,
@@ -1537,7 +1686,8 @@
         3,
         6
       ],
-      "group": "Contention"
+      "group": "Contention",
+      "rank": 13116
     },
     {
       "id": 104349,
@@ -1552,7 +1702,8 @@
         3,
         6
       ],
-      "group": "Contention"
+      "group": "Contention",
+      "rank": 13116
     },
     {
       "id": 104350,
@@ -1567,7 +1718,8 @@
         4,
         6
       ],
-      "group": "Kindling"
+      "group": "Kindling",
+      "rank": 13117
     },
     {
       "id": 104351,
@@ -1582,7 +1734,8 @@
         4,
         6
       ],
-      "group": "Kindling"
+      "group": "Kindling",
+      "rank": 13117
     },
     {
       "id": 104352,
@@ -1597,7 +1750,8 @@
         4,
         6
       ],
-      "group": "Kindling"
+      "group": "Kindling",
+      "rank": 13117
     },
     {
       "id": 104353,
@@ -1612,7 +1766,8 @@
         5,
         6
       ],
-      "group": "Conflict"
+      "group": "Conflict",
+      "rank": 13118
     },
     {
       "id": 104354,
@@ -1627,7 +1782,8 @@
         5,
         6
       ],
-      "group": "Conflict"
+      "group": "Conflict",
+      "rank": 13118
     },
     {
       "id": 104355,
@@ -1642,7 +1798,8 @@
         5,
         6
       ],
-      "group": "Conflict"
+      "group": "Conflict",
+      "rank": 13118
     },
     {
       "id": 104356,
@@ -1657,7 +1814,8 @@
         3,
         6
       ],
-      "group": "Moonlight"
+      "group": "Moonlight",
+      "rank": 13119
     },
     {
       "id": 104357,
@@ -1672,7 +1830,8 @@
         3,
         6
       ],
-      "group": "Moonlight"
+      "group": "Moonlight",
+      "rank": 13119
     },
     {
       "id": 104358,
@@ -1687,7 +1846,8 @@
         3,
         6
       ],
-      "group": "Moonlight"
+      "group": "Moonlight",
+      "rank": 13119
     },
     {
       "id": 104359,
@@ -1702,7 +1862,8 @@
         4,
         6
       ],
-      "group": "Elysium"
+      "group": "Elysium",
+      "rank": 13120
     },
     {
       "id": 104360,
@@ -1717,7 +1878,8 @@
         4,
         6
       ],
-      "group": "Elysium"
+      "group": "Elysium",
+      "rank": 13120
     },
     {
       "id": 104361,
@@ -1732,7 +1894,8 @@
         4,
         6
       ],
-      "group": "Elysium"
+      "group": "Elysium",
+      "rank": 13120
     },
     {
       "id": 104362,
@@ -1747,7 +1910,8 @@
         5,
         6
       ],
-      "group": "Vagrancy"
+      "group": "Vagrancy",
+      "rank": 13121
     },
     {
       "id": 104363,
@@ -1762,7 +1926,8 @@
         5,
         6
       ],
-      "group": "Vagrancy"
+      "group": "Vagrancy",
+      "rank": 13121
     },
     {
       "id": 104364,
@@ -1777,7 +1942,8 @@
         5,
         6
       ],
-      "group": "Vagrancy"
+      "group": "Vagrancy",
+      "rank": 13121
     },
     {
       "id": 104365,
@@ -1792,7 +1958,8 @@
         3,
         6
       ],
-      "group": "Charity"
+      "group": "Charity",
+      "rank": 13122
     },
     {
       "id": 104366,
@@ -1807,7 +1974,8 @@
         3,
         6
       ],
-      "group": "Charity"
+      "group": "Charity",
+      "rank": 13122
     },
     {
       "id": 104367,
@@ -1822,7 +1990,8 @@
         3,
         6
       ],
-      "group": "Charity"
+      "group": "Charity",
+      "rank": 13122
     },
     {
       "id": 104368,
@@ -1837,7 +2006,8 @@
         4,
         6
       ],
-      "group": "Fortitude"
+      "group": "Fortitude",
+      "rank": 13123
     },
     {
       "id": 104369,
@@ -1852,7 +2022,8 @@
         4,
         6
       ],
-      "group": "Fortitude"
+      "group": "Fortitude",
+      "rank": 13123
     },
     {
       "id": 104370,
@@ -1867,7 +2038,8 @@
         4,
         6
       ],
-      "group": "Fortitude"
+      "group": "Fortitude",
+      "rank": 13123
     },
     {
       "id": 104371,
@@ -1882,7 +2054,8 @@
         5,
         6
       ],
-      "group": "Glory"
+      "group": "Glory",
+      "rank": 13124
     },
     {
       "id": 104372,
@@ -1897,7 +2070,8 @@
         5,
         6
       ],
-      "group": "Glory"
+      "group": "Glory",
+      "rank": 13124
     },
     {
       "id": 104373,
@@ -1912,7 +2086,8 @@
         5,
         6
       ],
-      "group": "Glory"
+      "group": "Glory",
+      "rank": 13124
     },
     {
       "id": 112002,
@@ -1922,7 +2097,8 @@
       "kind": "enemy_drop",
       "family": 112002,
       "tier": 0,
-      "group": "Slimes"
+      "group": "Slimes",
+      "rank": 10601
     },
     {
       "id": 112003,
@@ -1932,7 +2108,8 @@
       "kind": "enemy_drop",
       "family": 112002,
       "tier": 1,
-      "group": "Slimes"
+      "group": "Slimes",
+      "rank": 10601
     },
     {
       "id": 112004,
@@ -1942,7 +2119,8 @@
       "kind": "enemy_drop",
       "family": 112002,
       "tier": 2,
-      "group": "Slimes"
+      "group": "Slimes",
+      "rank": 10601
     },
     {
       "id": 112005,
@@ -1952,7 +2130,8 @@
       "kind": "enemy_drop",
       "family": 112005,
       "tier": 0,
-      "group": "Hilichurl Masks"
+      "group": "Hilichurl Masks",
+      "rank": 10602
     },
     {
       "id": 112006,
@@ -1962,7 +2141,8 @@
       "kind": "enemy_drop",
       "family": 112005,
       "tier": 1,
-      "group": "Hilichurl Masks"
+      "group": "Hilichurl Masks",
+      "rank": 10602
     },
     {
       "id": 112007,
@@ -1972,7 +2152,8 @@
       "kind": "enemy_drop",
       "family": 112005,
       "tier": 2,
-      "group": "Hilichurl Masks"
+      "group": "Hilichurl Masks",
+      "rank": 10602
     },
     {
       "id": 112008,
@@ -1982,7 +2163,8 @@
       "kind": "enemy_drop",
       "family": 112008,
       "tier": 0,
-      "group": "Samachurl Scrolls"
+      "group": "Samachurl Scrolls",
+      "rank": 10603
     },
     {
       "id": 112009,
@@ -1992,7 +2174,8 @@
       "kind": "enemy_drop",
       "family": 112008,
       "tier": 1,
-      "group": "Samachurl Scrolls"
+      "group": "Samachurl Scrolls",
+      "rank": 10603
     },
     {
       "id": 112010,
@@ -2002,7 +2185,8 @@
       "kind": "enemy_drop",
       "family": 112008,
       "tier": 2,
-      "group": "Samachurl Scrolls"
+      "group": "Samachurl Scrolls",
+      "rank": 10603
     },
     {
       "id": 112011,
@@ -2012,7 +2196,8 @@
       "kind": "enemy_drop",
       "family": 112011,
       "tier": 0,
-      "group": "Hilichurl Arrows"
+      "group": "Hilichurl Arrows",
+      "rank": 10604
     },
     {
       "id": 112012,
@@ -2022,7 +2207,8 @@
       "kind": "enemy_drop",
       "family": 112011,
       "tier": 1,
-      "group": "Hilichurl Arrows"
+      "group": "Hilichurl Arrows",
+      "rank": 10604
     },
     {
       "id": 112013,
@@ -2032,7 +2218,8 @@
       "kind": "enemy_drop",
       "family": 112011,
       "tier": 2,
-      "group": "Hilichurl Arrows"
+      "group": "Hilichurl Arrows",
+      "rank": 10604
     },
     {
       "id": 112014,
@@ -2042,7 +2229,8 @@
       "kind": "elite_drop",
       "family": 112014,
       "tier": 0,
-      "group": "Large Hilichurl Horns"
+      "group": "Large Hilichurl Horns",
+      "rank": 10105
     },
     {
       "id": 112015,
@@ -2052,7 +2240,8 @@
       "kind": "elite_drop",
       "family": 112014,
       "tier": 1,
-      "group": "Large Hilichurl Horns"
+      "group": "Large Hilichurl Horns",
+      "rank": 10105
     },
     {
       "id": 112016,
@@ -2062,7 +2251,8 @@
       "kind": "elite_drop",
       "family": 112014,
       "tier": 2,
-      "group": "Large Hilichurl Horns"
+      "group": "Large Hilichurl Horns",
+      "rank": 10105
     },
     {
       "id": 112017,
@@ -2072,7 +2262,8 @@
       "kind": "elite_drop",
       "family": 112017,
       "tier": 0,
-      "group": "Statuette"
+      "group": "Statuette",
+      "rank": 10120
     },
     {
       "id": 112018,
@@ -2082,7 +2273,8 @@
       "kind": "elite_drop",
       "family": 112017,
       "tier": 1,
-      "group": "Statuette"
+      "group": "Statuette",
+      "rank": 10120
     },
     {
       "id": 112019,
@@ -2092,7 +2284,8 @@
       "kind": "elite_drop",
       "family": 112017,
       "tier": 2,
-      "group": "Statuette"
+      "group": "Statuette",
+      "rank": 10120
     },
     {
       "id": 112020,
@@ -2102,7 +2295,8 @@
       "kind": "elite_drop",
       "family": 112020,
       "tier": 0,
-      "group": "Ley Line Parts"
+      "group": "Ley Line Parts",
+      "rank": 10107
     },
     {
       "id": 112021,
@@ -2112,7 +2306,8 @@
       "kind": "elite_drop",
       "family": 112020,
       "tier": 1,
-      "group": "Ley Line Parts"
+      "group": "Ley Line Parts",
+      "rank": 10107
     },
     {
       "id": 112022,
@@ -2122,7 +2317,8 @@
       "kind": "elite_drop",
       "family": 112020,
       "tier": 2,
-      "group": "Ley Line Parts"
+      "group": "Ley Line Parts",
+      "rank": 10107
     },
     {
       "id": 112023,
@@ -2132,7 +2328,8 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 0,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10108
     },
     {
       "id": 112024,
@@ -2142,7 +2339,8 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 1,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10108
     },
     {
       "id": 112025,
@@ -2152,7 +2350,8 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 2,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10108
     },
     {
       "id": 112026,
@@ -2162,7 +2361,8 @@
       "kind": "elite_drop",
       "family": 112026,
       "tier": 0,
-      "group": "Mist Grass"
+      "group": "Mist Grass",
+      "rank": 10109
     },
     {
       "id": 112027,
@@ -2172,7 +2372,8 @@
       "kind": "elite_drop",
       "family": 112026,
       "tier": 1,
-      "group": "Mist Grass"
+      "group": "Mist Grass",
+      "rank": 10109
     },
     {
       "id": 112028,
@@ -2182,7 +2383,8 @@
       "kind": "elite_drop",
       "family": 112026,
       "tier": 2,
-      "group": "Mist Grass"
+      "group": "Mist Grass",
+      "rank": 10109
     },
     {
       "id": 112029,
@@ -2192,7 +2394,8 @@
       "kind": "elite_drop",
       "family": 112029,
       "tier": 0,
-      "group": "Sacrificial Knives"
+      "group": "Sacrificial Knives",
+      "rank": 10110
     },
     {
       "id": 112030,
@@ -2202,7 +2405,8 @@
       "kind": "elite_drop",
       "family": 112029,
       "tier": 1,
-      "group": "Sacrificial Knives"
+      "group": "Sacrificial Knives",
+      "rank": 10110
     },
     {
       "id": 112031,
@@ -2212,7 +2416,8 @@
       "kind": "elite_drop",
       "family": 112029,
       "tier": 2,
-      "group": "Sacrificial Knives"
+      "group": "Sacrificial Knives",
+      "rank": 10110
     },
     {
       "id": 112032,
@@ -2222,7 +2427,8 @@
       "kind": "enemy_drop",
       "family": 112032,
       "tier": 0,
-      "group": "Fatui Insignias"
+      "group": "Fatui Insignias",
+      "rank": 10611
     },
     {
       "id": 112033,
@@ -2232,7 +2438,8 @@
       "kind": "enemy_drop",
       "family": 112032,
       "tier": 1,
-      "group": "Fatui Insignias"
+      "group": "Fatui Insignias",
+      "rank": 10611
     },
     {
       "id": 112034,
@@ -2242,7 +2449,8 @@
       "kind": "enemy_drop",
       "family": 112032,
       "tier": 2,
-      "group": "Fatui Insignias"
+      "group": "Fatui Insignias",
+      "rank": 10611
     },
     {
       "id": 112035,
@@ -2252,7 +2460,8 @@
       "kind": "enemy_drop",
       "family": 112035,
       "tier": 0,
-      "group": "Treasure Hoarder Insignia"
+      "group": "Treasure Hoarder Insignia",
+      "rank": 10612
     },
     {
       "id": 112036,
@@ -2262,7 +2471,8 @@
       "kind": "enemy_drop",
       "family": 112035,
       "tier": 1,
-      "group": "Treasure Hoarder Insignia"
+      "group": "Treasure Hoarder Insignia",
+      "rank": 10612
     },
     {
       "id": 112037,
@@ -2272,7 +2482,8 @@
       "kind": "enemy_drop",
       "family": 112035,
       "tier": 2,
-      "group": "Treasure Hoarder Insignia"
+      "group": "Treasure Hoarder Insignia",
+      "rank": 10612
     },
     {
       "id": 112038,
@@ -2282,7 +2493,8 @@
       "kind": "enemy_drop",
       "family": 112038,
       "tier": 0,
-      "group": "Whopperflower Nectar"
+      "group": "Whopperflower Nectar",
+      "rank": 10613
     },
     {
       "id": 112039,
@@ -2292,7 +2504,8 @@
       "kind": "enemy_drop",
       "family": 112038,
       "tier": 1,
-      "group": "Whopperflower Nectar"
+      "group": "Whopperflower Nectar",
+      "rank": 10613
     },
     {
       "id": 112040,
@@ -2302,7 +2515,8 @@
       "kind": "enemy_drop",
       "family": 112038,
       "tier": 2,
-      "group": "Whopperflower Nectar"
+      "group": "Whopperflower Nectar",
+      "rank": 10613
     },
     {
       "id": 112041,
@@ -2312,7 +2526,8 @@
       "kind": "elite_drop",
       "family": 112041,
       "tier": 0,
-      "group": "Geovishap Bones"
+      "group": "Geovishap Bones",
+      "rank": 10114
     },
     {
       "id": 112042,
@@ -2322,7 +2537,8 @@
       "kind": "elite_drop",
       "family": 112041,
       "tier": 1,
-      "group": "Geovishap Bones"
+      "group": "Geovishap Bones",
+      "rank": 10114
     },
     {
       "id": 112043,
@@ -2332,7 +2548,8 @@
       "kind": "elite_drop",
       "family": 112041,
       "tier": 2,
-      "group": "Geovishap Bones"
+      "group": "Geovishap Bones",
+      "rank": 10114
     },
     {
       "id": 112044,
@@ -2342,7 +2559,8 @@
       "kind": "enemy_drop",
       "family": 112044,
       "tier": 0,
-      "group": "Handguards"
+      "group": "Handguards",
+      "rank": 10615
     },
     {
       "id": 112045,
@@ -2352,7 +2570,8 @@
       "kind": "enemy_drop",
       "family": 112044,
       "tier": 1,
-      "group": "Handguards"
+      "group": "Handguards",
+      "rank": 10615
     },
     {
       "id": 112046,
@@ -2362,7 +2581,8 @@
       "kind": "enemy_drop",
       "family": 112044,
       "tier": 2,
-      "group": "Handguards"
+      "group": "Handguards",
+      "rank": 10615
     },
     {
       "id": 112047,
@@ -2372,7 +2592,8 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 0,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10116
     },
     {
       "id": 112048,
@@ -2382,7 +2603,8 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 1,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10116
     },
     {
       "id": 112049,
@@ -2392,7 +2614,8 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 2,
-      "group": "Chaos Relics"
+      "group": "Chaos Relics",
+      "rank": 10116
     },
     {
       "id": 112050,
@@ -2402,7 +2625,8 @@
       "kind": "elite_drop",
       "family": 112050,
       "tier": 0,
-      "group": "Prisms"
+      "group": "Prisms",
+      "rank": 10117
     },
     {
       "id": 112051,
@@ -2412,7 +2636,8 @@
       "kind": "elite_drop",
       "family": 112050,
       "tier": 1,
-      "group": "Prisms"
+      "group": "Prisms",
+      "rank": 10117
     },
     {
       "id": 112052,
@@ -2422,7 +2647,8 @@
       "kind": "elite_drop",
       "family": 112050,
       "tier": 2,
-      "group": "Prisms"
+      "group": "Prisms",
+      "rank": 10117
     },
     {
       "id": 112053,
@@ -2432,7 +2658,8 @@
       "kind": "enemy_drop",
       "family": 112053,
       "tier": 0,
-      "group": "Spectral"
+      "group": "Spectral",
+      "rank": 10618
     },
     {
       "id": 112054,
@@ -2442,7 +2669,8 @@
       "kind": "enemy_drop",
       "family": 112053,
       "tier": 1,
-      "group": "Spectral"
+      "group": "Spectral",
+      "rank": 10618
     },
     {
       "id": 112055,
@@ -2452,7 +2680,8 @@
       "kind": "enemy_drop",
       "family": 112053,
       "tier": 2,
-      "group": "Spectral"
+      "group": "Spectral",
+      "rank": 10618
     },
     {
       "id": 112056,
@@ -2462,7 +2691,8 @@
       "kind": "elite_drop",
       "family": 112056,
       "tier": 0,
-      "group": "Concealed Riftwolf Claws"
+      "group": "Concealed Riftwolf Claws",
+      "rank": 10119
     },
     {
       "id": 112057,
@@ -2472,7 +2702,8 @@
       "kind": "elite_drop",
       "family": 112056,
       "tier": 1,
-      "group": "Concealed Riftwolf Claws"
+      "group": "Concealed Riftwolf Claws",
+      "rank": 10119
     },
     {
       "id": 112058,
@@ -2482,7 +2713,8 @@
       "kind": "elite_drop",
       "family": 112056,
       "tier": 2,
-      "group": "Concealed Riftwolf Claws"
+      "group": "Concealed Riftwolf Claws",
+      "rank": 10119
     },
     {
       "id": 112059,
@@ -2492,7 +2724,8 @@
       "kind": "enemy_drop",
       "family": 112059,
       "tier": 0,
-      "group": "Fungi Spores"
+      "group": "Fungi Spores",
+      "rank": 10621
     },
     {
       "id": 112060,
@@ -2502,7 +2735,8 @@
       "kind": "enemy_drop",
       "family": 112059,
       "tier": 1,
-      "group": "Fungi Spores"
+      "group": "Fungi Spores",
+      "rank": 10621
     },
     {
       "id": 112061,
@@ -2512,7 +2746,8 @@
       "kind": "enemy_drop",
       "family": 112059,
       "tier": 2,
-      "group": "Fungi Spores"
+      "group": "Fungi Spores",
+      "rank": 10621
     },
     {
       "id": 112062,
@@ -2522,7 +2757,8 @@
       "kind": "elite_drop",
       "family": 112062,
       "tier": 0,
-      "group": "Fungal Nuclei"
+      "group": "Fungal Nuclei",
+      "rank": 10122
     },
     {
       "id": 112063,
@@ -2532,7 +2768,8 @@
       "kind": "elite_drop",
       "family": 112062,
       "tier": 1,
-      "group": "Fungal Nuclei"
+      "group": "Fungal Nuclei",
+      "rank": 10122
     },
     {
       "id": 112064,
@@ -2542,7 +2779,8 @@
       "kind": "elite_drop",
       "family": 112062,
       "tier": 2,
-      "group": "Fungal Nuclei"
+      "group": "Fungal Nuclei",
+      "rank": 10122
     },
     {
       "id": 112065,
@@ -2552,7 +2790,8 @@
       "kind": "enemy_drop",
       "family": 112065,
       "tier": 0,
-      "group": "Eremite Eye Cover"
+      "group": "Eremite Eye Cover",
+      "rank": 10623
     },
     {
       "id": 112066,
@@ -2562,7 +2801,8 @@
       "kind": "enemy_drop",
       "family": 112065,
       "tier": 1,
-      "group": "Eremite Eye Cover"
+      "group": "Eremite Eye Cover",
+      "rank": 10623
     },
     {
       "id": 112067,
@@ -2572,7 +2812,8 @@
       "kind": "enemy_drop",
       "family": 112065,
       "tier": 2,
-      "group": "Eremite Eye Cover"
+      "group": "Eremite Eye Cover",
+      "rank": 10623
     },
     {
       "id": 112068,
@@ -2582,7 +2823,8 @@
       "kind": "elite_drop",
       "family": 112068,
       "tier": 0,
-      "group": "Drake Chaos Parts"
+      "group": "Drake Chaos Parts",
+      "rank": 10124
     },
     {
       "id": 112069,
@@ -2592,7 +2834,8 @@
       "kind": "elite_drop",
       "family": 112068,
       "tier": 1,
-      "group": "Drake Chaos Parts"
+      "group": "Drake Chaos Parts",
+      "rank": 10124
     },
     {
       "id": 112070,
@@ -2602,7 +2845,8 @@
       "kind": "elite_drop",
       "family": 112068,
       "tier": 2,
-      "group": "Drake Chaos Parts"
+      "group": "Drake Chaos Parts",
+      "rank": 10124
     },
     {
       "id": 112071,
@@ -2612,7 +2856,8 @@
       "kind": "elite_drop",
       "family": 112071,
       "tier": 0,
-      "group": "Primal Construct Prisms"
+      "group": "Primal Construct Prisms",
+      "rank": 10125
     },
     {
       "id": 112072,
@@ -2622,7 +2867,8 @@
       "kind": "elite_drop",
       "family": 112071,
       "tier": 1,
-      "group": "Primal Construct Prisms"
+      "group": "Primal Construct Prisms",
+      "rank": 10125
     },
     {
       "id": 112073,
@@ -2632,7 +2878,8 @@
       "kind": "elite_drop",
       "family": 112071,
       "tier": 2,
-      "group": "Primal Construct Prisms"
+      "group": "Primal Construct Prisms",
+      "rank": 10125
     },
     {
       "id": 112074,
@@ -2642,7 +2889,8 @@
       "kind": "elite_drop",
       "family": 112074,
       "tier": 0,
-      "group": "Consecrated Shells"
+      "group": "Consecrated Shells",
+      "rank": 10126
     },
     {
       "id": 112075,
@@ -2652,7 +2900,8 @@
       "kind": "elite_drop",
       "family": 112074,
       "tier": 1,
-      "group": "Consecrated Shells"
+      "group": "Consecrated Shells",
+      "rank": 10126
     },
     {
       "id": 112076,
@@ -2662,7 +2911,8 @@
       "kind": "elite_drop",
       "family": 112074,
       "tier": 2,
-      "group": "Consecrated Shells"
+      "group": "Consecrated Shells",
+      "rank": 10126
     },
     {
       "id": 112077,
@@ -2672,7 +2922,8 @@
       "kind": "elite_drop",
       "family": 112077,
       "tier": 0,
-      "group": "Flowers"
+      "group": "Flowers",
+      "rank": 10127
     },
     {
       "id": 112078,
@@ -2682,7 +2933,8 @@
       "kind": "elite_drop",
       "family": 112077,
       "tier": 1,
-      "group": "Flowers"
+      "group": "Flowers",
+      "rank": 10127
     },
     {
       "id": 112079,
@@ -2692,7 +2944,8 @@
       "kind": "elite_drop",
       "family": 112077,
       "tier": 2,
-      "group": "Flowers"
+      "group": "Flowers",
+      "rank": 10127
     },
     {
       "id": 112080,
@@ -2702,7 +2955,8 @@
       "kind": "enemy_drop",
       "family": 112080,
       "tier": 0,
-      "group": "Oceanic Crystals"
+      "group": "Oceanic Crystals",
+      "rank": 10628
     },
     {
       "id": 112081,
@@ -2712,7 +2966,8 @@
       "kind": "enemy_drop",
       "family": 112080,
       "tier": 1,
-      "group": "Oceanic Crystals"
+      "group": "Oceanic Crystals",
+      "rank": 10628
     },
     {
       "id": 112082,
@@ -2722,7 +2977,8 @@
       "kind": "enemy_drop",
       "family": 112080,
       "tier": 2,
-      "group": "Oceanic Crystals"
+      "group": "Oceanic Crystals",
+      "rank": 10628
     },
     {
       "id": 112083,
@@ -2732,7 +2988,8 @@
       "kind": "enemy_drop",
       "family": 112083,
       "tier": 0,
-      "group": "Gears"
+      "group": "Gears",
+      "rank": 10629
     },
     {
       "id": 112084,
@@ -2742,7 +2999,8 @@
       "kind": "enemy_drop",
       "family": 112083,
       "tier": 1,
-      "group": "Gears"
+      "group": "Gears",
+      "rank": 10629
     },
     {
       "id": 112085,
@@ -2752,7 +3010,8 @@
       "kind": "enemy_drop",
       "family": 112083,
       "tier": 2,
-      "group": "Gears"
+      "group": "Gears",
+      "rank": 10629
     },
     {
       "id": 112086,
@@ -2762,7 +3021,8 @@
       "kind": "elite_drop",
       "family": 112086,
       "tier": 0,
-      "group": "Tainted Waters"
+      "group": "Tainted Waters",
+      "rank": 10130
     },
     {
       "id": 112087,
@@ -2772,7 +3032,8 @@
       "kind": "elite_drop",
       "family": 112086,
       "tier": 1,
-      "group": "Tainted Waters"
+      "group": "Tainted Waters",
+      "rank": 10130
     },
     {
       "id": 112088,
@@ -2782,7 +3043,8 @@
       "kind": "elite_drop",
       "family": 112086,
       "tier": 2,
-      "group": "Tainted Waters"
+      "group": "Tainted Waters",
+      "rank": 10130
     },
     {
       "id": 112089,
@@ -2792,7 +3054,8 @@
       "kind": "elite_drop",
       "family": 112089,
       "tier": 0,
-      "group": "Alien Cores"
+      "group": "Alien Cores",
+      "rank": 10131
     },
     {
       "id": 112090,
@@ -2802,7 +3065,8 @@
       "kind": "elite_drop",
       "family": 112089,
       "tier": 1,
-      "group": "Alien Cores"
+      "group": "Alien Cores",
+      "rank": 10131
     },
     {
       "id": 112091,
@@ -2812,7 +3076,8 @@
       "kind": "elite_drop",
       "family": 112089,
       "tier": 2,
-      "group": "Alien Cores"
+      "group": "Alien Cores",
+      "rank": 10131
     },
     {
       "id": 112092,
@@ -2822,7 +3087,8 @@
       "kind": "elite_drop",
       "family": 112092,
       "tier": 0,
-      "group": "Pocket Watch"
+      "group": "Pocket Watch",
+      "rank": 10132
     },
     {
       "id": 112093,
@@ -2832,7 +3098,8 @@
       "kind": "elite_drop",
       "family": 112092,
       "tier": 1,
-      "group": "Pocket Watch"
+      "group": "Pocket Watch",
+      "rank": 10132
     },
     {
       "id": 112094,
@@ -2842,7 +3109,8 @@
       "kind": "elite_drop",
       "family": 112092,
       "tier": 2,
-      "group": "Pocket Watch"
+      "group": "Pocket Watch",
+      "rank": 10132
     },
     {
       "id": 112095,
@@ -2852,7 +3120,8 @@
       "kind": "elite_drop",
       "family": 112095,
       "tier": 0,
-      "group": "Fins"
+      "group": "Fins",
+      "rank": 10133
     },
     {
       "id": 112096,
@@ -2862,7 +3131,8 @@
       "kind": "elite_drop",
       "family": 112095,
       "tier": 1,
-      "group": "Fins"
+      "group": "Fins",
+      "rank": 10133
     },
     {
       "id": 112097,
@@ -2872,7 +3142,8 @@
       "kind": "elite_drop",
       "family": 112095,
       "tier": 2,
-      "group": "Fins"
+      "group": "Fins",
+      "rank": 10133
     },
     {
       "id": 112098,
@@ -2882,7 +3153,8 @@
       "kind": "elite_drop",
       "family": 112098,
       "tier": 0,
-      "group": "Hilts"
+      "group": "Hilts",
+      "rank": 10134
     },
     {
       "id": 112099,
@@ -2892,7 +3164,8 @@
       "kind": "elite_drop",
       "family": 112098,
       "tier": 1,
-      "group": "Hilts"
+      "group": "Hilts",
+      "rank": 10134
     },
     {
       "id": 112100,
@@ -2902,7 +3175,8 @@
       "kind": "elite_drop",
       "family": 112098,
       "tier": 2,
-      "group": "Hilts"
+      "group": "Hilts",
+      "rank": 10134
     },
     {
       "id": 112101,
@@ -2912,7 +3186,8 @@
       "kind": "enemy_drop",
       "family": 112101,
       "tier": 0,
-      "group": "Saurian Fangs"
+      "group": "Saurian Fangs",
+      "rank": 10635
     },
     {
       "id": 112102,
@@ -2922,7 +3197,8 @@
       "kind": "enemy_drop",
       "family": 112101,
       "tier": 1,
-      "group": "Saurian Fangs"
+      "group": "Saurian Fangs",
+      "rank": 10635
     },
     {
       "id": 112103,
@@ -2932,7 +3208,8 @@
       "kind": "enemy_drop",
       "family": 112101,
       "tier": 2,
-      "group": "Saurian Fangs"
+      "group": "Saurian Fangs",
+      "rank": 10635
     },
     {
       "id": 112104,
@@ -2942,7 +3219,8 @@
       "kind": "enemy_drop",
       "family": 112104,
       "tier": 0,
-      "group": "Tribal Whistle"
+      "group": "Tribal Whistle",
+      "rank": 10636
     },
     {
       "id": 112105,
@@ -2952,7 +3230,8 @@
       "kind": "enemy_drop",
       "family": 112104,
       "tier": 1,
-      "group": "Tribal Whistle"
+      "group": "Tribal Whistle",
+      "rank": 10636
     },
     {
       "id": 112106,
@@ -2962,7 +3241,8 @@
       "kind": "enemy_drop",
       "family": 112104,
       "tier": 2,
-      "group": "Tribal Whistle"
+      "group": "Tribal Whistle",
+      "rank": 10636
     },
     {
       "id": 112107,
@@ -2972,7 +3252,8 @@
       "kind": "elite_drop",
       "family": 112107,
       "tier": 0,
-      "group": "Wayob Idol"
+      "group": "Wayob Idol",
+      "rank": 10137
     },
     {
       "id": 112108,
@@ -2982,7 +3263,8 @@
       "kind": "elite_drop",
       "family": 112107,
       "tier": 1,
-      "group": "Wayob Idol"
+      "group": "Wayob Idol",
+      "rank": 10137
     },
     {
       "id": 112109,
@@ -2992,7 +3274,8 @@
       "kind": "elite_drop",
       "family": 112107,
       "tier": 2,
-      "group": "Wayob Idol"
+      "group": "Wayob Idol",
+      "rank": 10137
     },
     {
       "id": 112110,
@@ -3002,7 +3285,8 @@
       "kind": "elite_drop",
       "family": 112110,
       "tier": 0,
-      "group": "Avatar of Lava Fragment"
+      "group": "Avatar of Lava Fragment",
+      "rank": 10138
     },
     {
       "id": 112111,
@@ -3012,7 +3296,8 @@
       "kind": "elite_drop",
       "family": 112110,
       "tier": 1,
-      "group": "Avatar of Lava Fragment"
+      "group": "Avatar of Lava Fragment",
+      "rank": 10138
     },
     {
       "id": 112112,
@@ -3022,7 +3307,8 @@
       "kind": "elite_drop",
       "family": 112110,
       "tier": 2,
-      "group": "Avatar of Lava Fragment"
+      "group": "Avatar of Lava Fragment",
+      "rank": 10138
     },
     {
       "id": 112113,
@@ -3032,7 +3318,8 @@
       "kind": "elite_drop",
       "family": 112113,
       "tier": 0,
-      "group": "Secret Source"
+      "group": "Secret Source",
+      "rank": 10139
     },
     {
       "id": 112114,
@@ -3042,7 +3329,8 @@
       "kind": "elite_drop",
       "family": 112113,
       "tier": 1,
-      "group": "Secret Source"
+      "group": "Secret Source",
+      "rank": 10139
     },
     {
       "id": 112115,
@@ -3052,7 +3340,8 @@
       "kind": "elite_drop",
       "family": 112113,
       "tier": 2,
-      "group": "Secret Source"
+      "group": "Secret Source",
+      "rank": 10139
     },
     {
       "id": 112116,
@@ -3062,7 +3351,8 @@
       "kind": "elite_drop",
       "family": 112116,
       "tier": 0,
-      "group": "Mimiflora Leaf"
+      "group": "Mimiflora Leaf",
+      "rank": 10140
     },
     {
       "id": 112117,
@@ -3072,7 +3362,8 @@
       "kind": "elite_drop",
       "family": 112116,
       "tier": 1,
-      "group": "Mimiflora Leaf"
+      "group": "Mimiflora Leaf",
+      "rank": 10140
     },
     {
       "id": 112118,
@@ -3082,7 +3373,8 @@
       "kind": "elite_drop",
       "family": 112116,
       "tier": 2,
-      "group": "Mimiflora Leaf"
+      "group": "Mimiflora Leaf",
+      "rank": 10140
     },
     {
       "id": 112119,
@@ -3092,7 +3384,8 @@
       "kind": "elite_drop",
       "family": 112119,
       "tier": 0,
-      "group": "Shells"
+      "group": "Shells",
+      "rank": 10141
     },
     {
       "id": 112120,
@@ -3102,7 +3395,8 @@
       "kind": "elite_drop",
       "family": 112119,
       "tier": 1,
-      "group": "Shells"
+      "group": "Shells",
+      "rank": 10141
     },
     {
       "id": 112121,
@@ -3112,7 +3406,8 @@
       "kind": "elite_drop",
       "family": 112119,
       "tier": 2,
-      "group": "Shells"
+      "group": "Shells",
+      "rank": 10141
     },
     {
       "id": 112122,
@@ -3122,7 +3417,8 @@
       "kind": "enemy_drop",
       "family": 112122,
       "tier": 0,
-      "group": "Drive Shaft"
+      "group": "Drive Shaft",
+      "rank": 10637
     },
     {
       "id": 112123,
@@ -3132,7 +3428,8 @@
       "kind": "enemy_drop",
       "family": 112122,
       "tier": 1,
-      "group": "Drive Shaft"
+      "group": "Drive Shaft",
+      "rank": 10637
     },
     {
       "id": 112124,
@@ -3142,7 +3439,8 @@
       "kind": "enemy_drop",
       "family": 112122,
       "tier": 2,
-      "group": "Drive Shaft"
+      "group": "Drive Shaft",
+      "rank": 10637
     },
     {
       "id": 112125,
@@ -3152,7 +3450,8 @@
       "kind": "enemy_drop",
       "family": 112125,
       "tier": 0,
-      "group": "Warrant"
+      "group": "Warrant",
+      "rank": 10638
     },
     {
       "id": 112126,
@@ -3162,7 +3461,8 @@
       "kind": "enemy_drop",
       "family": 112125,
       "tier": 1,
-      "group": "Warrant"
+      "group": "Warrant",
+      "rank": 10638
     },
     {
       "id": 112127,
@@ -3172,7 +3472,8 @@
       "kind": "enemy_drop",
       "family": 112125,
       "tier": 2,
-      "group": "Warrant"
+      "group": "Warrant",
+      "rank": 10638
     },
     {
       "id": 112128,
@@ -3182,7 +3483,8 @@
       "kind": "elite_drop",
       "family": 112128,
       "tier": 0,
-      "group": "Frostnight"
+      "group": "Frostnight",
+      "rank": 10142
     },
     {
       "id": 112129,
@@ -3192,7 +3494,8 @@
       "kind": "elite_drop",
       "family": 112128,
       "tier": 1,
-      "group": "Frostnight"
+      "group": "Frostnight",
+      "rank": 10142
     },
     {
       "id": 112130,
@@ -3202,7 +3505,8 @@
       "kind": "elite_drop",
       "family": 112128,
       "tier": 2,
-      "group": "Frostnight"
+      "group": "Frostnight",
+      "rank": 10142
     },
     {
       "id": 112131,
@@ -3212,7 +3516,8 @@
       "kind": "elite_drop",
       "family": 112131,
       "tier": 0,
-      "group": "Radiant Bone"
+      "group": "Radiant Bone",
+      "rank": 10143
     },
     {
       "id": 112132,
@@ -3222,7 +3527,8 @@
       "kind": "elite_drop",
       "family": 112131,
       "tier": 1,
-      "group": "Radiant Bone"
+      "group": "Radiant Bone",
+      "rank": 10143
     },
     {
       "id": 112133,
@@ -3232,7 +3538,8 @@
       "kind": "elite_drop",
       "family": 112131,
       "tier": 2,
-      "group": "Radiant Bone"
+      "group": "Radiant Bone",
+      "rank": 10143
     },
     {
       "id": 112134,
@@ -3242,7 +3549,8 @@
       "kind": "elite_drop",
       "family": 112134,
       "tier": 0,
-      "group": "Mistshroud"
+      "group": "Mistshroud",
+      "rank": 10144
     },
     {
       "id": 112135,
@@ -3252,7 +3560,8 @@
       "kind": "elite_drop",
       "family": 112134,
       "tier": 1,
-      "group": "Mistshroud"
+      "group": "Mistshroud",
+      "rank": 10144
     },
     {
       "id": 112136,
@@ -3262,7 +3571,8 @@
       "kind": "elite_drop",
       "family": 112134,
       "tier": 2,
-      "group": "Mistshroud"
+      "group": "Mistshroud",
+      "rank": 10144
     },
     {
       "id": 112137,
@@ -3272,7 +3582,8 @@
       "kind": "elite_drop",
       "family": 112137,
       "tier": 0,
-      "group": "Deep Shadow"
+      "group": "Deep Shadow",
+      "rank": 10145
     },
     {
       "id": 112138,
@@ -3282,7 +3593,8 @@
       "kind": "elite_drop",
       "family": 112137,
       "tier": 1,
-      "group": "Deep Shadow"
+      "group": "Deep Shadow",
+      "rank": 10145
     },
     {
       "id": 112139,
@@ -3292,7 +3604,8 @@
       "kind": "elite_drop",
       "family": 112137,
       "tier": 2,
-      "group": "Deep Shadow"
+      "group": "Deep Shadow",
+      "rank": 10145
     },
     {
       "id": 112140,
@@ -3302,7 +3615,8 @@
       "kind": "elite_drop",
       "family": 112140,
       "tier": 0,
-      "group": "Flaming Hilt"
+      "group": "Flaming Hilt",
+      "rank": 10146
     },
     {
       "id": 112141,
@@ -3312,7 +3626,8 @@
       "kind": "elite_drop",
       "family": 112140,
       "tier": 1,
-      "group": "Flaming Hilt"
+      "group": "Flaming Hilt",
+      "rank": 10146
     },
     {
       "id": 112142,
@@ -3322,7 +3637,8 @@
       "kind": "elite_drop",
       "family": 112140,
       "tier": 2,
-      "group": "Flaming Hilt"
+      "group": "Flaming Hilt",
+      "rank": 10146
     },
     {
       "id": 112143,
@@ -3332,7 +3648,8 @@
       "kind": "elite_drop",
       "family": 112143,
       "tier": 0,
-      "group": "Lunar Iron"
+      "group": "Lunar Iron",
+      "rank": 10147
     },
     {
       "id": 112144,
@@ -3342,7 +3659,8 @@
       "kind": "elite_drop",
       "family": 112143,
       "tier": 1,
-      "group": "Lunar Iron"
+      "group": "Lunar Iron",
+      "rank": 10147
     },
     {
       "id": 112145,
@@ -3352,7 +3670,8 @@
       "kind": "elite_drop",
       "family": 112143,
       "tier": 2,
-      "group": "Lunar Iron"
+      "group": "Lunar Iron",
+      "rank": 10147
     },
     {
       "id": 112146,
@@ -3362,7 +3681,8 @@
       "kind": "enemy_drop",
       "family": 112146,
       "tier": 0,
-      "group": "Ethereal Crystals"
+      "group": "Ethereal Crystals",
+      "rank": 10639
     },
     {
       "id": 112147,
@@ -3372,7 +3692,8 @@
       "kind": "enemy_drop",
       "family": 112146,
       "tier": 1,
-      "group": "Ethereal Crystals"
+      "group": "Ethereal Crystals",
+      "rank": 10639
     },
     {
       "id": 112148,
@@ -3382,7 +3703,8 @@
       "kind": "enemy_drop",
       "family": 112146,
       "tier": 2,
-      "group": "Ethereal Crystals"
+      "group": "Ethereal Crystals",
+      "rank": 10639
     },
     {
       "id": 112149,
@@ -3392,7 +3714,8 @@
       "kind": "enemy_drop",
       "family": 112149,
       "tier": 0,
-      "group": "Chimeric Cores"
+      "group": "Chimeric Cores",
+      "rank": 10640
     },
     {
       "id": 112150,
@@ -3402,7 +3725,8 @@
       "kind": "enemy_drop",
       "family": 112149,
       "tier": 1,
-      "group": "Chimeric Cores"
+      "group": "Chimeric Cores",
+      "rank": 10640
     },
     {
       "id": 112151,
@@ -3412,7 +3736,8 @@
       "kind": "enemy_drop",
       "family": 112149,
       "tier": 2,
-      "group": "Chimeric Cores"
+      "group": "Chimeric Cores",
+      "rank": 10640
     },
     {
       "id": 112152,
@@ -3422,7 +3747,8 @@
       "kind": "elite_drop",
       "family": 112152,
       "tier": 0,
-      "group": "Accreted Material"
+      "group": "Accreted Material",
+      "rank": 10148
     },
     {
       "id": 112153,
@@ -3432,7 +3758,8 @@
       "kind": "elite_drop",
       "family": 112152,
       "tier": 1,
-      "group": "Accreted Material"
+      "group": "Accreted Material",
+      "rank": 10148
     },
     {
       "id": 112154,
@@ -3442,7 +3769,8 @@
       "kind": "elite_drop",
       "family": 112152,
       "tier": 2,
-      "group": "Accreted Material"
+      "group": "Accreted Material",
+      "rank": 10148
     },
     {
       "id": 112155,
@@ -3452,7 +3780,8 @@
       "kind": "elite_drop",
       "family": 112155,
       "tier": 0,
-      "group": "Plants of Life"
+      "group": "Plants of Life",
+      "rank": 10149
     },
     {
       "id": 112156,
@@ -3462,7 +3791,8 @@
       "kind": "elite_drop",
       "family": 112155,
       "tier": 1,
-      "group": "Plants of Life"
+      "group": "Plants of Life",
+      "rank": 10149
     },
     {
       "id": 112157,
@@ -3472,7 +3802,8 @@
       "kind": "elite_drop",
       "family": 112155,
       "tier": 2,
-      "group": "Plants of Life"
+      "group": "Plants of Life",
+      "rank": 10149
     },
     {
       "id": 112158,
@@ -3482,7 +3813,8 @@
       "kind": "elite_drop",
       "family": 112158,
       "tier": 0,
-      "group": "Snowborn Heart"
+      "group": "Snowborn Heart",
+      "rank": 10150
     },
     {
       "id": 112159,
@@ -3492,7 +3824,8 @@
       "kind": "elite_drop",
       "family": 112158,
       "tier": 1,
-      "group": "Snowborn Heart"
+      "group": "Snowborn Heart",
+      "rank": 10150
     },
     {
       "id": 112160,
@@ -3502,21 +3835,24 @@
       "kind": "elite_drop",
       "family": 112158,
       "tier": 2,
-      "group": "Snowborn Heart"
+      "group": "Snowborn Heart",
+      "rank": 10150
     },
     {
       "id": 113001,
       "name": "Hurricane Seed",
       "icon": "UI_ItemIcon_113001",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113002,
       "name": "Lightning Prism",
       "icon": "UI_ItemIcon_113002",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113003,
@@ -3524,7 +3860,8 @@
       "icon": "UI_ItemIcon_113003",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Stormterror"
+      "group": "Stormterror",
+      "rank": 11101
     },
     {
       "id": 113004,
@@ -3532,7 +3869,8 @@
       "icon": "UI_ItemIcon_113004",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Stormterror"
+      "group": "Stormterror",
+      "rank": 11101
     },
     {
       "id": 113005,
@@ -3540,7 +3878,8 @@
       "icon": "UI_ItemIcon_113005",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Stormterror"
+      "group": "Stormterror",
+      "rank": 11101
     },
     {
       "id": 113006,
@@ -3548,7 +3887,8 @@
       "icon": "UI_ItemIcon_113006",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Andrius"
+      "group": "Andrius",
+      "rank": 11101
     },
     {
       "id": 113007,
@@ -3556,7 +3896,8 @@
       "icon": "UI_ItemIcon_113007",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Andrius"
+      "group": "Andrius",
+      "rank": 11101
     },
     {
       "id": 113008,
@@ -3564,35 +3905,40 @@
       "icon": "UI_ItemIcon_113008",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Andrius"
+      "group": "Andrius",
+      "rank": 11101
     },
     {
       "id": 113009,
       "name": "Basalt Pillar",
       "icon": "UI_ItemIcon_113009",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113010,
       "name": "Hoarfrost Core",
       "icon": "UI_ItemIcon_113010",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113011,
       "name": "Everflame Seed",
       "icon": "UI_ItemIcon_113011",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113012,
       "name": "Cleansing Heart",
       "icon": "UI_ItemIcon_113012",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113013,
@@ -3600,7 +3946,8 @@
       "icon": "UI_ItemIcon_113013",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Childe"
+      "group": "Childe",
+      "rank": 11101
     },
     {
       "id": 113014,
@@ -3608,7 +3955,8 @@
       "icon": "UI_ItemIcon_113014",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Childe"
+      "group": "Childe",
+      "rank": 11101
     },
     {
       "id": 113015,
@@ -3616,14 +3964,16 @@
       "icon": "UI_ItemIcon_113015",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Childe"
+      "group": "Childe",
+      "rank": 11101
     },
     {
       "id": 113016,
       "name": "Juvenile Jade",
       "icon": "UI_ItemIcon_113016",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113017,
@@ -3631,7 +3981,8 @@
       "icon": "UI_ItemIcon_113017",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Azhdaha"
+      "group": "Azhdaha",
+      "rank": 11101
     },
     {
       "id": 113018,
@@ -3639,7 +3990,8 @@
       "icon": "UI_ItemIcon_113018",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Azhdaha"
+      "group": "Azhdaha",
+      "rank": 11101
     },
     {
       "id": 113019,
@@ -3647,42 +3999,48 @@
       "icon": "UI_ItemIcon_113019",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Azhdaha"
+      "group": "Azhdaha",
+      "rank": 11101
     },
     {
       "id": 113020,
       "name": "Crystalline Bloom",
       "icon": "UI_ItemIcon_113020",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113021,
       "name": "Dream Solvent",
       "icon": "UI_ItemIcon_113021",
       "rarity": 4,
-      "kind": "catalyst"
+      "kind": "catalyst",
+      "rank": 410011
     },
     {
       "id": 113022,
       "name": "Marionette Core",
       "icon": "UI_ItemIcon_113022",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113023,
       "name": "Perpetual Heart",
       "icon": "UI_ItemIcon_113023",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113024,
       "name": "Smoldering Pearl",
       "icon": "UI_ItemIcon_113024",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113025,
@@ -3690,7 +4048,8 @@
       "icon": "UI_ItemIcon_113025",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "La Signora"
+      "group": "La Signora",
+      "rank": 11101
     },
     {
       "id": 113026,
@@ -3698,7 +4057,8 @@
       "icon": "UI_ItemIcon_113026",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "La Signora"
+      "group": "La Signora",
+      "rank": 11101
     },
     {
       "id": 113027,
@@ -3706,35 +4066,40 @@
       "icon": "UI_ItemIcon_113027",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "La Signora"
+      "group": "La Signora",
+      "rank": 11101
     },
     {
       "id": 113028,
       "name": "Dew of Repudiation",
       "icon": "UI_ItemIcon_113028",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113029,
       "name": "Storm Beads",
       "icon": "UI_ItemIcon_113029",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113030,
       "name": "Riftborn Regalia",
       "icon": "UI_ItemIcon_113030",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113031,
       "name": "Dragonheir's False Fin",
       "icon": "UI_ItemIcon_113031",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113032,
@@ -3742,7 +4107,8 @@
       "icon": "UI_ItemIcon_113032",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Magatsu Mitake Narukami no Mikoto"
+      "group": "Magatsu Mitake Narukami no Mikoto",
+      "rank": 11101
     },
     {
       "id": 113033,
@@ -3750,7 +4116,8 @@
       "icon": "UI_ItemIcon_113033",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Magatsu Mitake Narukami no Mikoto"
+      "group": "Magatsu Mitake Narukami no Mikoto",
+      "rank": 11101
     },
     {
       "id": 113034,
@@ -3758,49 +4125,56 @@
       "icon": "UI_ItemIcon_113034",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Magatsu Mitake Narukami no Mikoto"
+      "group": "Magatsu Mitake Narukami no Mikoto",
+      "rank": 11101
     },
     {
       "id": 113035,
       "name": "Runic Fang",
       "icon": "UI_ItemIcon_113035",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113036,
       "name": "Majestic Hooked Beak",
       "icon": "UI_ItemIcon_113036",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113037,
       "name": "Thunderclap Fruitcore",
       "icon": "UI_ItemIcon_113037",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113038,
       "name": "Perpetual Caliber",
       "icon": "UI_ItemIcon_113038",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113039,
       "name": "Light Guiding Tetrahedron",
       "icon": "UI_ItemIcon_113039",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113040,
       "name": "Quelled Creeper",
       "icon": "UI_ItemIcon_113040",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113041,
@@ -3808,7 +4182,8 @@
       "icon": "UI_ItemIcon_113041",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Shouki no Kami, the Prodigal"
+      "group": "Shouki no Kami, the Prodigal",
+      "rank": 11101
     },
     {
       "id": 113042,
@@ -3816,7 +4191,8 @@
       "icon": "UI_ItemIcon_113042",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Shouki no Kami, the Prodigal"
+      "group": "Shouki no Kami, the Prodigal",
+      "rank": 11101
     },
     {
       "id": 113043,
@@ -3824,21 +4200,24 @@
       "icon": "UI_ItemIcon_113043",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Shouki no Kami, the Prodigal"
+      "group": "Shouki no Kami, the Prodigal",
+      "rank": 11101
     },
     {
       "id": 113044,
       "name": "Pseudo-Stamens",
       "icon": "UI_ItemIcon_113044",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113045,
       "name": "Evergloom Ring",
       "icon": "UI_ItemIcon_113045",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113046,
@@ -3846,7 +4225,8 @@
       "icon": "UI_ItemIcon_113046",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Guardian of Apep's Oasis"
+      "group": "Guardian of Apep's Oasis",
+      "rank": 11101
     },
     {
       "id": 113047,
@@ -3854,7 +4234,8 @@
       "icon": "UI_ItemIcon_113047",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Guardian of Apep's Oasis"
+      "group": "Guardian of Apep's Oasis",
+      "rank": 11101
     },
     {
       "id": 113048,
@@ -3862,42 +4243,48 @@
       "icon": "UI_ItemIcon_113048",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Guardian of Apep's Oasis"
+      "group": "Guardian of Apep's Oasis",
+      "rank": 11101
     },
     {
       "id": 113049,
       "name": "Artificed Spare Clockwork Component — Coppelia",
       "icon": "UI_ItemIcon_113049",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113050,
       "name": "Artificed Spare Clockwork Component — Coppelius",
       "icon": "UI_ItemIcon_113050",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113051,
       "name": "Emperor's Resolution",
       "icon": "UI_ItemIcon_113051",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113052,
       "name": "\"Tourbillon Device\"",
       "icon": "UI_ItemIcon_113052",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113053,
       "name": "Fontemer Unihorn",
       "icon": "UI_ItemIcon_113053",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113054,
@@ -3905,7 +4292,8 @@
       "icon": "UI_ItemIcon_113054",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "All-Devouring Narwhal"
+      "group": "All-Devouring Narwhal",
+      "rank": 11101
     },
     {
       "id": 113055,
@@ -3913,7 +4301,8 @@
       "icon": "UI_ItemIcon_113055",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "All-Devouring Narwhal"
+      "group": "All-Devouring Narwhal",
+      "rank": 11101
     },
     {
       "id": 113056,
@@ -3921,28 +4310,32 @@
       "icon": "UI_ItemIcon_113056",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "All-Devouring Narwhal"
+      "group": "All-Devouring Narwhal",
+      "rank": 11101
     },
     {
       "id": 113057,
       "name": "Water That Failed To Transcend",
       "icon": "UI_ItemIcon_113057",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113058,
       "name": "Cloudseam Scale",
       "icon": "UI_ItemIcon_113058",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113059,
       "name": "Fragment of a Golden Melody",
       "icon": "UI_ItemIcon_113059",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113060,
@@ -3950,7 +4343,8 @@
       "icon": "UI_ItemIcon_113060",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Knave"
+      "group": "The Knave",
+      "rank": 11101
     },
     {
       "id": 113061,
@@ -3958,7 +4352,8 @@
       "icon": "UI_ItemIcon_113061",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Knave"
+      "group": "The Knave",
+      "rank": 11101
     },
     {
       "id": 113062,
@@ -3966,35 +4361,40 @@
       "icon": "UI_ItemIcon_113062",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Knave"
+      "group": "The Knave",
+      "rank": 11101
     },
     {
       "id": 113064,
       "name": "Mark of the Binding Blessing",
       "icon": "UI_ItemIcon_113064",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113065,
       "name": "Overripe Flamegranate",
       "icon": "UI_ItemIcon_113065",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113066,
       "name": "Gold-Inscribed Secret Source Core",
       "icon": "UI_ItemIcon_113066",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113067,
       "name": "Ensnaring Gaze",
       "icon": "UI_ItemIcon_113067",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113068,
@@ -4002,7 +4402,8 @@
       "icon": "UI_ItemIcon_113068",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Lord of Eroded Primal Fire"
+      "group": "Lord of Eroded Primal Fire",
+      "rank": 11101
     },
     {
       "id": 113069,
@@ -4010,7 +4411,8 @@
       "icon": "UI_ItemIcon_113069",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Lord of Eroded Primal Fire"
+      "group": "Lord of Eroded Primal Fire",
+      "rank": 11101
     },
     {
       "id": 113070,
@@ -4018,21 +4420,24 @@
       "icon": "UI_ItemIcon_113070",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Lord of Eroded Primal Fire"
+      "group": "Lord of Eroded Primal Fire",
+      "rank": 11101
     },
     {
       "id": 113071,
       "name": "Talisman of the Enigmatic Land",
       "icon": "UI_ItemIcon_113071",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113072,
       "name": "Sparkless Statue Core",
       "icon": "UI_ItemIcon_113072",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113073,
@@ -4040,7 +4445,8 @@
       "icon": "UI_ItemIcon_113073",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Ascended King"
+      "group": "Ascended King",
+      "rank": 11101
     },
     {
       "id": 113074,
@@ -4048,7 +4454,8 @@
       "icon": "UI_ItemIcon_113074",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Ascended King"
+      "group": "Ascended King",
+      "rank": 11101
     },
     {
       "id": 113075,
@@ -4056,42 +4463,48 @@
       "icon": "UI_ItemIcon_113075",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Ascended King"
+      "group": "Ascended King",
+      "rank": 11101
     },
     {
       "id": 113076,
       "name": "Secret Source Airflow Accumulator",
       "icon": "UI_ItemIcon_113076",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113077,
       "name": "Precision Kuuvahki Stamping Die",
       "icon": "UI_ItemIcon_113077",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113078,
       "name": "Lightbearing Scale-Feather",
       "icon": "UI_ItemIcon_113078",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113079,
       "name": "Radiant Antler",
       "icon": "UI_ItemIcon_113079",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113080,
       "name": "Cyclic Military Kuuvahki Core",
       "icon": "UI_ItemIcon_113080",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113081,
@@ -4099,7 +4512,8 @@
       "icon": "UI_ItemIcon_113081",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Doctor"
+      "group": "The Doctor",
+      "rank": 11101
     },
     {
       "id": 113082,
@@ -4107,7 +4521,8 @@
       "icon": "UI_ItemIcon_113082",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Doctor"
+      "group": "The Doctor",
+      "rank": 11101
     },
     {
       "id": 113083,
@@ -4115,28 +4530,32 @@
       "icon": "UI_ItemIcon_113083",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "The Doctor"
+      "group": "The Doctor",
+      "rank": 11101
     },
     {
       "id": 113084,
       "name": "Remnant of the Dreadwing",
       "icon": "UI_ItemIcon_113084",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113085,
       "name": "Prismatic Severed Tail",
       "icon": "UI_ItemIcon_113085",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113086,
       "name": "Plume of the Fallen Watcher",
       "icon": "UI_ItemIcon_113086",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113087,
@@ -4144,7 +4563,8 @@
       "icon": "UI_ItemIcon_113087",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Il Dottore"
+      "group": "Il Dottore",
+      "rank": 11101
     },
     {
       "id": 113088,
@@ -4152,7 +4572,8 @@
       "icon": "UI_ItemIcon_113088",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Il Dottore"
+      "group": "Il Dottore",
+      "rank": 11101
     },
     {
       "id": 113089,
@@ -4160,35 +4581,40 @@
       "icon": "UI_ItemIcon_113089",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Il Dottore"
+      "group": "Il Dottore",
+      "rank": 11101
     },
     {
       "id": 113090,
       "name": "Unscorched Blossom Branch",
       "icon": "UI_ItemIcon_113090",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113091,
       "name": "Severed Tail of the Sky-Roamer",
       "icon": "UI_ItemIcon_113091",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113092,
       "name": "Vagabond's Cracked Armor",
       "icon": "UI_ItemIcon_113092",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113093,
       "name": "Shattered Stability Anchor",
       "icon": "UI_ItemIcon_113093",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 113094,
@@ -4196,7 +4622,8 @@
       "icon": "UI_ItemIcon_113094",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Matrix of Eternally Transcendent Algorithms"
+      "group": "Matrix of Eternally Transcendent Algorithms",
+      "rank": 11101
     },
     {
       "id": 113095,
@@ -4204,7 +4631,8 @@
       "icon": "UI_ItemIcon_113095",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Matrix of Eternally Transcendent Algorithms"
+      "group": "Matrix of Eternally Transcendent Algorithms",
+      "rank": 11101
     },
     {
       "id": 113096,
@@ -4212,14 +4640,16 @@
       "icon": "UI_ItemIcon_113096",
       "rarity": 5,
       "kind": "weekly_boss",
-      "group": "Matrix of Eternally Transcendent Algorithms"
+      "group": "Matrix of Eternally Transcendent Algorithms",
+      "rank": 11101
     },
     {
       "id": 113097,
       "name": "Damaged Flint",
       "icon": "UI_ItemIcon_113097",
       "rarity": 4,
-      "kind": "world_boss"
+      "kind": "world_boss",
+      "rank": 11101
     },
     {
       "id": 114001,
@@ -4234,7 +4664,8 @@
         3,
         6
       ],
-      "group": "Decarabian"
+      "group": "Decarabian",
+      "rank": 15101
     },
     {
       "id": 114002,
@@ -4249,7 +4680,8 @@
         3,
         6
       ],
-      "group": "Decarabian"
+      "group": "Decarabian",
+      "rank": 15101
     },
     {
       "id": 114003,
@@ -4264,7 +4696,8 @@
         3,
         6
       ],
-      "group": "Decarabian"
+      "group": "Decarabian",
+      "rank": 15101
     },
     {
       "id": 114004,
@@ -4279,7 +4712,8 @@
         3,
         6
       ],
-      "group": "Decarabian"
+      "group": "Decarabian",
+      "rank": 15101
     },
     {
       "id": 114005,
@@ -4294,7 +4728,8 @@
         4,
         6
       ],
-      "group": "Boreal Wolf"
+      "group": "Boreal Wolf",
+      "rank": 15102
     },
     {
       "id": 114006,
@@ -4309,7 +4744,8 @@
         4,
         6
       ],
-      "group": "Boreal Wolf"
+      "group": "Boreal Wolf",
+      "rank": 15102
     },
     {
       "id": 114007,
@@ -4324,7 +4760,8 @@
         4,
         6
       ],
-      "group": "Boreal Wolf"
+      "group": "Boreal Wolf",
+      "rank": 15102
     },
     {
       "id": 114008,
@@ -4339,7 +4776,8 @@
         4,
         6
       ],
-      "group": "Boreal Wolf"
+      "group": "Boreal Wolf",
+      "rank": 15102
     },
     {
       "id": 114009,
@@ -4354,7 +4792,8 @@
         5,
         6
       ],
-      "group": "Dandelion Gladiator"
+      "group": "Dandelion Gladiator",
+      "rank": 15103
     },
     {
       "id": 114010,
@@ -4369,7 +4808,8 @@
         5,
         6
       ],
-      "group": "Dandelion Gladiator"
+      "group": "Dandelion Gladiator",
+      "rank": 15103
     },
     {
       "id": 114011,
@@ -4384,7 +4824,8 @@
         5,
         6
       ],
-      "group": "Dandelion Gladiator"
+      "group": "Dandelion Gladiator",
+      "rank": 15103
     },
     {
       "id": 114012,
@@ -4399,7 +4840,8 @@
         5,
         6
       ],
-      "group": "Dandelion Gladiator"
+      "group": "Dandelion Gladiator",
+      "rank": 15103
     },
     {
       "id": 114013,
@@ -4414,7 +4856,8 @@
         3,
         6
       ],
-      "group": "Guyun"
+      "group": "Guyun",
+      "rank": 15104
     },
     {
       "id": 114014,
@@ -4429,7 +4872,8 @@
         3,
         6
       ],
-      "group": "Guyun"
+      "group": "Guyun",
+      "rank": 15104
     },
     {
       "id": 114015,
@@ -4444,7 +4888,8 @@
         3,
         6
       ],
-      "group": "Guyun"
+      "group": "Guyun",
+      "rank": 15104
     },
     {
       "id": 114016,
@@ -4459,7 +4904,8 @@
         3,
         6
       ],
-      "group": "Guyun"
+      "group": "Guyun",
+      "rank": 15104
     },
     {
       "id": 114017,
@@ -4474,7 +4920,8 @@
         4,
         6
       ],
-      "group": "Mist Veiled Elixir"
+      "group": "Mist Veiled Elixir",
+      "rank": 15105
     },
     {
       "id": 114018,
@@ -4489,7 +4936,8 @@
         4,
         6
       ],
-      "group": "Mist Veiled Elixir"
+      "group": "Mist Veiled Elixir",
+      "rank": 15105
     },
     {
       "id": 114019,
@@ -4504,7 +4952,8 @@
         4,
         6
       ],
-      "group": "Mist Veiled Elixir"
+      "group": "Mist Veiled Elixir",
+      "rank": 15105
     },
     {
       "id": 114020,
@@ -4519,7 +4968,8 @@
         4,
         6
       ],
-      "group": "Mist Veiled Elixir"
+      "group": "Mist Veiled Elixir",
+      "rank": 15105
     },
     {
       "id": 114021,
@@ -4534,7 +4984,8 @@
         5,
         6
       ],
-      "group": "Aerosiderite"
+      "group": "Aerosiderite",
+      "rank": 15106
     },
     {
       "id": 114022,
@@ -4549,7 +5000,8 @@
         5,
         6
       ],
-      "group": "Aerosiderite"
+      "group": "Aerosiderite",
+      "rank": 15106
     },
     {
       "id": 114023,
@@ -4564,7 +5016,8 @@
         5,
         6
       ],
-      "group": "Aerosiderite"
+      "group": "Aerosiderite",
+      "rank": 15106
     },
     {
       "id": 114024,
@@ -4579,7 +5032,8 @@
         5,
         6
       ],
-      "group": "Aerosiderite"
+      "group": "Aerosiderite",
+      "rank": 15106
     },
     {
       "id": 114025,
@@ -4594,7 +5048,8 @@
         3,
         6
       ],
-      "group": "Branch of a Distant Sea"
+      "group": "Branch of a Distant Sea",
+      "rank": 15107
     },
     {
       "id": 114026,
@@ -4609,7 +5064,8 @@
         3,
         6
       ],
-      "group": "Branch of a Distant Sea"
+      "group": "Branch of a Distant Sea",
+      "rank": 15107
     },
     {
       "id": 114027,
@@ -4624,7 +5080,8 @@
         3,
         6
       ],
-      "group": "Branch of a Distant Sea"
+      "group": "Branch of a Distant Sea",
+      "rank": 15107
     },
     {
       "id": 114028,
@@ -4639,7 +5096,8 @@
         3,
         6
       ],
-      "group": "Branch of a Distant Sea"
+      "group": "Branch of a Distant Sea",
+      "rank": 15107
     },
     {
       "id": 114029,
@@ -4654,7 +5112,8 @@
         4,
         6
       ],
-      "group": "Narukami's"
+      "group": "Narukami's",
+      "rank": 15108
     },
     {
       "id": 114030,
@@ -4669,7 +5128,8 @@
         4,
         6
       ],
-      "group": "Narukami's"
+      "group": "Narukami's",
+      "rank": 15108
     },
     {
       "id": 114031,
@@ -4684,7 +5144,8 @@
         4,
         6
       ],
-      "group": "Narukami's"
+      "group": "Narukami's",
+      "rank": 15108
     },
     {
       "id": 114032,
@@ -4699,7 +5160,8 @@
         4,
         6
       ],
-      "group": "Narukami's"
+      "group": "Narukami's",
+      "rank": 15108
     },
     {
       "id": 114033,
@@ -4714,7 +5176,8 @@
         5,
         6
       ],
-      "group": "Oni Masks"
+      "group": "Oni Masks",
+      "rank": 15109
     },
     {
       "id": 114034,
@@ -4729,7 +5192,8 @@
         5,
         6
       ],
-      "group": "Oni Masks"
+      "group": "Oni Masks",
+      "rank": 15109
     },
     {
       "id": 114035,
@@ -4744,7 +5208,8 @@
         5,
         6
       ],
-      "group": "Oni Masks"
+      "group": "Oni Masks",
+      "rank": 15109
     },
     {
       "id": 114036,
@@ -4759,7 +5224,8 @@
         5,
         6
       ],
-      "group": "Oni Masks"
+      "group": "Oni Masks",
+      "rank": 15109
     },
     {
       "id": 114037,
@@ -4774,7 +5240,8 @@
         3,
         6
       ],
-      "group": "Talismans of the Forest Dew"
+      "group": "Talismans of the Forest Dew",
+      "rank": 15110
     },
     {
       "id": 114038,
@@ -4789,7 +5256,8 @@
         3,
         6
       ],
-      "group": "Talismans of the Forest Dew"
+      "group": "Talismans of the Forest Dew",
+      "rank": 15110
     },
     {
       "id": 114039,
@@ -4804,7 +5272,8 @@
         3,
         6
       ],
-      "group": "Talismans of the Forest Dew"
+      "group": "Talismans of the Forest Dew",
+      "rank": 15110
     },
     {
       "id": 114040,
@@ -4819,7 +5288,8 @@
         3,
         6
       ],
-      "group": "Talismans of the Forest Dew"
+      "group": "Talismans of the Forest Dew",
+      "rank": 15110
     },
     {
       "id": 114041,
@@ -4834,7 +5304,8 @@
         4,
         6
       ],
-      "group": "Oasis Garden"
+      "group": "Oasis Garden",
+      "rank": 15111
     },
     {
       "id": 114042,
@@ -4849,7 +5320,8 @@
         4,
         6
       ],
-      "group": "Oasis Garden"
+      "group": "Oasis Garden",
+      "rank": 15111
     },
     {
       "id": 114043,
@@ -4864,7 +5336,8 @@
         4,
         6
       ],
-      "group": "Oasis Garden"
+      "group": "Oasis Garden",
+      "rank": 15111
     },
     {
       "id": 114044,
@@ -4879,7 +5352,8 @@
         4,
         6
       ],
-      "group": "Oasis Garden"
+      "group": "Oasis Garden",
+      "rank": 15111
     },
     {
       "id": 114045,
@@ -4894,7 +5368,8 @@
         5,
         6
       ],
-      "group": "Scorching Might"
+      "group": "Scorching Might",
+      "rank": 15112
     },
     {
       "id": 114046,
@@ -4909,7 +5384,8 @@
         5,
         6
       ],
-      "group": "Scorching Might"
+      "group": "Scorching Might",
+      "rank": 15112
     },
     {
       "id": 114047,
@@ -4924,7 +5400,8 @@
         5,
         6
       ],
-      "group": "Scorching Might"
+      "group": "Scorching Might",
+      "rank": 15112
     },
     {
       "id": 114048,
@@ -4939,7 +5416,8 @@
         5,
         6
       ],
-      "group": "Scorching Might"
+      "group": "Scorching Might",
+      "rank": 15112
     },
     {
       "id": 114049,
@@ -4954,7 +5432,8 @@
         3,
         6
       ],
-      "group": "Ancient Chord"
+      "group": "Ancient Chord",
+      "rank": 15113
     },
     {
       "id": 114050,
@@ -4969,7 +5448,8 @@
         3,
         6
       ],
-      "group": "Ancient Chord"
+      "group": "Ancient Chord",
+      "rank": 15113
     },
     {
       "id": 114051,
@@ -4984,7 +5464,8 @@
         3,
         6
       ],
-      "group": "Ancient Chord"
+      "group": "Ancient Chord",
+      "rank": 15113
     },
     {
       "id": 114052,
@@ -4999,7 +5480,8 @@
         3,
         6
       ],
-      "group": "Ancient Chord"
+      "group": "Ancient Chord",
+      "rank": 15113
     },
     {
       "id": 114053,
@@ -5014,7 +5496,8 @@
         4,
         6
       ],
-      "group": "Sacred Dewdrop"
+      "group": "Sacred Dewdrop",
+      "rank": 15114
     },
     {
       "id": 114054,
@@ -5029,7 +5512,8 @@
         4,
         6
       ],
-      "group": "Sacred Dewdrop"
+      "group": "Sacred Dewdrop",
+      "rank": 15114
     },
     {
       "id": 114055,
@@ -5044,7 +5528,8 @@
         4,
         6
       ],
-      "group": "Sacred Dewdrop"
+      "group": "Sacred Dewdrop",
+      "rank": 15114
     },
     {
       "id": 114056,
@@ -5059,7 +5544,8 @@
         4,
         6
       ],
-      "group": "Sacred Dewdrop"
+      "group": "Sacred Dewdrop",
+      "rank": 15114
     },
     {
       "id": 114057,
@@ -5074,7 +5560,8 @@
         5,
         6
       ],
-      "group": "Pristine Sea"
+      "group": "Pristine Sea",
+      "rank": 15115
     },
     {
       "id": 114058,
@@ -5089,7 +5576,8 @@
         5,
         6
       ],
-      "group": "Pristine Sea"
+      "group": "Pristine Sea",
+      "rank": 15115
     },
     {
       "id": 114059,
@@ -5104,7 +5592,8 @@
         5,
         6
       ],
-      "group": "Pristine Sea"
+      "group": "Pristine Sea",
+      "rank": 15115
     },
     {
       "id": 114060,
@@ -5119,7 +5608,8 @@
         5,
         6
       ],
-      "group": "Pristine Sea"
+      "group": "Pristine Sea",
+      "rank": 15115
     },
     {
       "id": 114061,
@@ -5134,7 +5624,8 @@
         3,
         6
       ],
-      "group": "Blazing Sacrificial Heart"
+      "group": "Blazing Sacrificial Heart",
+      "rank": 15116
     },
     {
       "id": 114062,
@@ -5149,7 +5640,8 @@
         3,
         6
       ],
-      "group": "Blazing Sacrificial Heart"
+      "group": "Blazing Sacrificial Heart",
+      "rank": 15116
     },
     {
       "id": 114063,
@@ -5164,7 +5656,8 @@
         3,
         6
       ],
-      "group": "Blazing Sacrificial Heart"
+      "group": "Blazing Sacrificial Heart",
+      "rank": 15116
     },
     {
       "id": 114064,
@@ -5179,7 +5672,8 @@
         3,
         6
       ],
-      "group": "Blazing Sacrificial Heart"
+      "group": "Blazing Sacrificial Heart",
+      "rank": 15116
     },
     {
       "id": 114065,
@@ -5194,7 +5688,8 @@
         4,
         6
       ],
-      "group": "Sacred Lord Mask"
+      "group": "Sacred Lord Mask",
+      "rank": 15117
     },
     {
       "id": 114066,
@@ -5209,7 +5704,8 @@
         4,
         6
       ],
-      "group": "Sacred Lord Mask"
+      "group": "Sacred Lord Mask",
+      "rank": 15117
     },
     {
       "id": 114067,
@@ -5224,7 +5720,8 @@
         4,
         6
       ],
-      "group": "Sacred Lord Mask"
+      "group": "Sacred Lord Mask",
+      "rank": 15117
     },
     {
       "id": 114068,
@@ -5239,7 +5736,8 @@
         4,
         6
       ],
-      "group": "Sacred Lord Mask"
+      "group": "Sacred Lord Mask",
+      "rank": 15117
     },
     {
       "id": 114069,
@@ -5254,7 +5752,8 @@
         5,
         6
       ],
-      "group": "Mystic Mirror"
+      "group": "Mystic Mirror",
+      "rank": 15118
     },
     {
       "id": 114070,
@@ -5269,7 +5768,8 @@
         5,
         6
       ],
-      "group": "Mystic Mirror"
+      "group": "Mystic Mirror",
+      "rank": 15118
     },
     {
       "id": 114071,
@@ -5284,7 +5784,8 @@
         5,
         6
       ],
-      "group": "Mystic Mirror"
+      "group": "Mystic Mirror",
+      "rank": 15118
     },
     {
       "id": 114072,
@@ -5299,7 +5800,8 @@
         5,
         6
       ],
-      "group": "Mystic Mirror"
+      "group": "Mystic Mirror",
+      "rank": 15118
     },
     {
       "id": 114073,
@@ -5314,7 +5816,8 @@
         3,
         6
       ],
-      "group": "Artful Device"
+      "group": "Artful Device",
+      "rank": 15119
     },
     {
       "id": 114074,
@@ -5329,7 +5832,8 @@
         3,
         6
       ],
-      "group": "Artful Device"
+      "group": "Artful Device",
+      "rank": 15119
     },
     {
       "id": 114075,
@@ -5344,7 +5848,8 @@
         3,
         6
       ],
-      "group": "Artful Device"
+      "group": "Artful Device",
+      "rank": 15119
     },
     {
       "id": 114076,
@@ -5359,7 +5864,8 @@
         3,
         6
       ],
-      "group": "Artful Device"
+      "group": "Artful Device",
+      "rank": 15119
     },
     {
       "id": 114077,
@@ -5374,7 +5880,8 @@
         4,
         6
       ],
-      "group": "Long Night Flint"
+      "group": "Long Night Flint",
+      "rank": 15120
     },
     {
       "id": 114078,
@@ -5389,7 +5896,8 @@
         4,
         6
       ],
-      "group": "Long Night Flint"
+      "group": "Long Night Flint",
+      "rank": 15120
     },
     {
       "id": 114079,
@@ -5404,7 +5912,8 @@
         4,
         6
       ],
-      "group": "Long Night Flint"
+      "group": "Long Night Flint",
+      "rank": 15120
     },
     {
       "id": 114080,
@@ -5419,7 +5928,8 @@
         4,
         6
       ],
-      "group": "Long Night Flint"
+      "group": "Long Night Flint",
+      "rank": 15120
     },
     {
       "id": 114081,
@@ -5434,7 +5944,8 @@
         5,
         6
       ],
-      "group": "Far-North Scions"
+      "group": "Far-North Scions",
+      "rank": 15121
     },
     {
       "id": 114082,
@@ -5449,7 +5960,8 @@
         5,
         6
       ],
-      "group": "Far-North Scions"
+      "group": "Far-North Scions",
+      "rank": 15121
     },
     {
       "id": 114083,
@@ -5464,7 +5976,8 @@
         5,
         6
       ],
-      "group": "Far-North Scions"
+      "group": "Far-North Scions",
+      "rank": 15121
     },
     {
       "id": 114084,
@@ -5479,7 +5992,8 @@
         5,
         6
       ],
-      "group": "Far-North Scions"
+      "group": "Far-North Scions",
+      "rank": 15121
     },
     {
       "id": 114085,
@@ -5494,7 +6008,8 @@
         3,
         6
       ],
-      "group": "Pale Star Army"
+      "group": "Pale Star Army",
+      "rank": 15122
     },
     {
       "id": 114086,
@@ -5509,7 +6024,8 @@
         3,
         6
       ],
-      "group": "Pale Star Army"
+      "group": "Pale Star Army",
+      "rank": 15122
     },
     {
       "id": 114087,
@@ -5524,7 +6040,8 @@
         3,
         6
       ],
-      "group": "Pale Star Army"
+      "group": "Pale Star Army",
+      "rank": 15122
     },
     {
       "id": 114088,
@@ -5539,7 +6056,8 @@
         3,
         6
       ],
-      "group": "Pale Star Army"
+      "group": "Pale Star Army",
+      "rank": 15122
     },
     {
       "id": 114089,
@@ -5554,7 +6072,8 @@
         4,
         6
       ],
-      "group": "Cellared Spiritual Nectar"
+      "group": "Cellared Spiritual Nectar",
+      "rank": 15123
     },
     {
       "id": 114090,
@@ -5569,7 +6088,8 @@
         4,
         6
       ],
-      "group": "Cellared Spiritual Nectar"
+      "group": "Cellared Spiritual Nectar",
+      "rank": 15123
     },
     {
       "id": 114091,
@@ -5584,7 +6104,8 @@
         4,
         6
       ],
-      "group": "Cellared Spiritual Nectar"
+      "group": "Cellared Spiritual Nectar",
+      "rank": 15123
     },
     {
       "id": 114092,
@@ -5599,7 +6120,8 @@
         4,
         6
       ],
-      "group": "Cellared Spiritual Nectar"
+      "group": "Cellared Spiritual Nectar",
+      "rank": 15123
     },
     {
       "id": 114093,
@@ -5614,7 +6136,8 @@
         5,
         6
       ],
-      "group": "The Frost Emperor"
+      "group": "The Frost Emperor",
+      "rank": 15124
     },
     {
       "id": 114094,
@@ -5629,7 +6152,8 @@
         5,
         6
       ],
-      "group": "The Frost Emperor"
+      "group": "The Frost Emperor",
+      "rank": 15124
     },
     {
       "id": 114095,
@@ -5644,7 +6168,8 @@
         5,
         6
       ],
-      "group": "The Frost Emperor"
+      "group": "The Frost Emperor",
+      "rank": 15124
     },
     {
       "id": 114096,
@@ -5659,7 +6184,8 @@
         5,
         6
       ],
-      "group": "The Frost Emperor"
+      "group": "The Frost Emperor",
+      "rank": 15124
     }
   ],
   "characters": [
