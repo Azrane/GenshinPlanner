@@ -1,0 +1,50 @@
+name: Icons
+
+# Keeps icons/ complete: downloads any icon the game data lists that the repo lacks.
+on:
+  push:
+    branches: [main]
+    paths: [data/genshinplanner_icons.json]
+  schedule:
+    - cron: "17 11 * * *" # daily, to pick up icons the hosts add after a patch
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icons
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Automatic runs wait for the first batch of icons to be uploaded by hand.
+      - name: Check for the first batch
+        id: ready
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || ls icons/*.png >/dev/null 2>&1; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "icons/ is still empty: waiting for the first upload (or run this action by hand)."
+          fi
+      - name: Download missing icons
+        if: steps.ready.outputs.go == 'true'
+        run: python tools/fetch_icons.py
+      - name: Commit new icons
+        if: steps.ready.outputs.go == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A icons MISSING_ICONS.md 2>/dev/null || git add -A icons
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Icons: add $(git diff --cached --name-only -- icons | wc -l) new"
+            git push
+          fi
