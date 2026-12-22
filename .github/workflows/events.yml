@@ -1,0 +1,36 @@
+name: Events
+
+# Keeps data/genshinplanner_events.json in step with paimon.moe's event timeline.
+on:
+  schedule:
+    - cron: "41 */6 * * *" # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: events
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the timeline
+        run: python tools/fetch_events.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/genshinplanner_events.json
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Events: update from paimon.moe"
+            git push
+          fi

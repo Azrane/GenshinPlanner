@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "source": "paimon.moe event timeline (MIT licence, Copyright (c) 2021 Made Baruna)",
+  "source_url": "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/src/data/timeline.js",
+  "events": [
+    {
+      "name": "Spiral Abyss",
+      "start": "2026-10-16 04:00:00",
+      "end": "2026-11-16 04:00:00",
+      "server_time": false
+    },
+    {
+      "name": "Imaginarium Theater",
+      "start": "2026-11-01 04:00:00",
+      "end": "2026-12-01 04:00:00",
+      "server_time": false
+    },
+    {
+      "name": "Battle Pass - Sacred Spirit Chronicle",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-12-14 03:59:59",
+      "server_time": true
+    },
+    {
+      "name": "Chanson of Many Waters - Furina Banner",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-11-24 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47284168"
+    },
+    {
+      "name": "Epitome Invocation - Weapon Banner",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-11-24 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47284168"
+    },
+    {
+      "name": "Hour of Ruin",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-12-15 14:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47284167"
+    },
+    {
+      "name": "Myriad Patterns Unfold - Mitya Banner",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-11-24 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47284168"
+    },
+    {
+      "name": "The Grand Defense: Defy the Unjust Judgment",
+      "start": "2026-11-04 06:00:00",
+      "end": "2026-12-16 05:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47284166"
+    },
+    {
+      "name": "Stygian Onslaught",
+      "start": "2026-11-11 10:00:00",
+      "end": "2026-12-15 03:59:59",
+      "server_time": false
+    },
+    {
+      "name": "Spiral Abyss",
+      "start": "2026-11-16 04:00:00",
+      "end": "2026-12-16 04:00:00",
+      "server_time": false
+    },
+    {
+      "name": "Stress Block Smashing Project",
+      "start": "2026-11-20 10:00:00",
+      "end": "2026-11-30 03:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47482557"
+    },
+    {
+      "name": "Epitome Invocation - Weapon Banner",
+      "start": "2026-11-24 18:00:00",
+      "end": "2026-12-15 14:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47494924"
+    },
+    {
+      "name": "Harmonious Abundance - Zibai Banner",
+      "start": "2026-11-24 18:00:00",
+      "end": "2026-12-15 14:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47494924"
+    },
+    {
+      "name": "Names Forged Beneath Blazing Skies - Chronicled Wish Banner",
+      "start": "2026-11-24 18:00:00",
+      "end": "2026-12-15 14:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47494924"
+    },
+    {
+      "name": "Ya-hoho! Compendium - Linnea Banner",
+      "start": "2026-11-24 18:00:00",
+      "end": "2026-12-15 14:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47494924"
+    },
+    {
+      "name": "Frames of Fierce Splendor",
+      "start": "2026-11-27 10:00:00",
+      "end": "2026-12-07 03:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47495002"
+    },
+    {
+      "name": "Imaginarium Theater",
+      "start": "2026-12-01 04:00:00",
+      "end": "2027-01-01 04:00:00",
+      "server_time": false
+    },
+    {
+      "name": "Ley Line Overflow",
+      "start": "2026-12-07 04:00:00",
+      "end": "2026-12-14 03:59:59",
+      "server_time": false,
+      "url": "https://www.hoyolab.com/article/47495002"
+    },
+    {
+      "name": "Spiral Abyss",
+      "start": "2026-12-16 04:00:00",
+      "end": "2027-01-16 04:00:00",
+      "server_time": false
+    },
+    {
+      "name": "Battle Pass - Bequeathed Bounty",
+      "start": "2026-12-16 06:00:00",
+      "end": "2027-01-25 03:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788213"
+    },
+    {
+      "name": "Darkest Night Turns to Dawn - Anastasya Banner",
+      "start": "2026-12-16 06:00:00",
+      "end": "2027-01-05 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788145"
+    },
+    {
+      "name": "Epitome Invocation - Weapon Banner",
+      "start": "2026-12-16 06:00:00",
+      "end": "2027-01-05 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788145"
+    },
+    {
+      "name": "In the Pale Star's Service - Danica Banner",
+      "start": "2026-12-16 06:00:00",
+      "end": "2027-01-05 17:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788145"
+    },
+    {
+      "name": "The World She Loves",
+      "start": "2026-12-16 06:00:00",
+      "end": "2027-01-26 14:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788142"
+    },
+    {
+      "name": "A Study in Divergence",
+      "start": "2026-12-18 10:00:00",
+      "end": "2026-12-28 03:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788213"
+    },
+    {
+      "name": "Stygian Onslaught",
+      "start": "2026-12-23 10:00:00",
+      "end": "2027-01-26 03:59:59",
+      "server_time": false
+    },
+    {
+      "name": "The Wind's Refrain, the Flower's Name",
+      "start": "2026-12-31 10:00:00",
+      "end": "2027-01-18 03:59:59",
+      "server_time": true,
+      "url": "https://www.hoyolab.com/article/47788213"
+    }
+  ]
+}
