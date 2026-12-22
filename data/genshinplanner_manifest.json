@@ -1,8 +1,9 @@
 {
-  "bytes": 2398881,
+  "built": 1797911564,
+  "bytes": 2405129,
   "game_version": "7.3.0",
-  "lists_bytes": 534678,
+  "lists_bytes": 534680,
   "lists_schema": 1,
   "schema": 1,
-  "source_commit": "663f2f3ea151be236d223b7fc3860df101edfac4"
+  "source_commit": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce"
 }

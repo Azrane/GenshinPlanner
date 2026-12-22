@@ -1,7 +1,8 @@
 {
   "schema": 1,
   "game_version": "7.3.0",
-  "source_commit": "663f2f3ea151be236d223b7fc3860df101edfac4",
+  "source_commit": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce",
+  "built": 1797911564,
   "materials": [
     {
       "id": 202,
@@ -928,6 +929,14 @@
       "rarity": 2,
       "kind": "catalyst",
       "rank": 410011
+    },
+    {
+      "id": 104300,
+      "name": "Masterless Stella Fortuna",
+      "icon": "UI_ItemIcon_104300",
+      "rarity": 5,
+      "kind": "other",
+      "rank": 12108
     },
     {
       "id": 104301,
@@ -3844,7 +3853,10 @@
       "icon": "UI_ItemIcon_113001",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104151
+      ]
     },
     {
       "id": 113002,
@@ -3852,7 +3864,10 @@
       "icon": "UI_ItemIcon_113002",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113003,
@@ -3861,7 +3876,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Stormterror",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113004,
@@ -3870,7 +3890,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Stormterror",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113005,
@@ -3879,7 +3904,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Stormterror",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113006,
@@ -3888,7 +3918,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Andrius",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113007,
@@ -3897,7 +3932,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Andrius",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113008,
@@ -3906,7 +3946,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Andrius",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113009,
@@ -3914,7 +3959,10 @@
       "icon": "UI_ItemIcon_113009",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113010,
@@ -3922,7 +3970,10 @@
       "icon": "UI_ItemIcon_113010",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113011,
@@ -3930,7 +3981,10 @@
       "icon": "UI_ItemIcon_113011",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113012,
@@ -3938,7 +3992,10 @@
       "icon": "UI_ItemIcon_113012",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113013,
@@ -3947,7 +4004,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Childe",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113014,
@@ -3956,7 +4018,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Childe",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113015,
@@ -3965,7 +4032,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Childe",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113016,
@@ -3973,7 +4045,14 @@
       "icon": "UI_ItemIcon_113016",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113017,
@@ -3982,7 +4061,14 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Azhdaha",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113018,
@@ -3991,7 +4077,14 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Azhdaha",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113019,
@@ -4000,7 +4093,14 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Azhdaha",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141,
+        104161,
+        104171
+      ]
     },
     {
       "id": 113020,
@@ -4008,7 +4108,10 @@
       "icon": "UI_ItemIcon_113020",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113021,
@@ -4024,7 +4127,11 @@
       "icon": "UI_ItemIcon_113022",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104151,
+        104161
+      ]
     },
     {
       "id": 113023,
@@ -4032,7 +4139,11 @@
       "icon": "UI_ItemIcon_113023",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161,
+        104171
+      ]
     },
     {
       "id": 113024,
@@ -4040,7 +4151,10 @@
       "icon": "UI_ItemIcon_113024",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113025,
@@ -4049,7 +4163,11 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "La Signora",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 113026,
@@ -4058,7 +4176,11 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "La Signora",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 113027,
@@ -4067,7 +4189,11 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "La Signora",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 113028,
@@ -4075,7 +4201,10 @@
       "icon": "UI_ItemIcon_113028",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113029,
@@ -4083,7 +4212,10 @@
       "icon": "UI_ItemIcon_113029",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113030,
@@ -4091,7 +4223,10 @@
       "icon": "UI_ItemIcon_113030",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113031,
@@ -4099,7 +4234,11 @@
       "icon": "UI_ItemIcon_113031",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141,
+        104161
+      ]
     },
     {
       "id": 113032,
@@ -4108,7 +4247,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Magatsu Mitake Narukami no Mikoto",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113033,
@@ -4117,7 +4259,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Magatsu Mitake Narukami no Mikoto",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113034,
@@ -4126,7 +4271,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Magatsu Mitake Narukami no Mikoto",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113035,
@@ -4134,7 +4282,10 @@
       "icon": "UI_ItemIcon_113035",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113036,
@@ -4142,7 +4293,10 @@
       "icon": "UI_ItemIcon_113036",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113037,
@@ -4150,7 +4304,10 @@
       "icon": "UI_ItemIcon_113037",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113038,
@@ -4158,7 +4315,11 @@
       "icon": "UI_ItemIcon_113038",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104161
+      ]
     },
     {
       "id": 113039,
@@ -4166,7 +4327,11 @@
       "icon": "UI_ItemIcon_113039",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104151
+      ]
     },
     {
       "id": 113040,
@@ -4174,7 +4339,10 @@
       "icon": "UI_ItemIcon_113040",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113041,
@@ -4183,7 +4351,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Shouki no Kami, the Prodigal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113042,
@@ -4192,7 +4365,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Shouki no Kami, the Prodigal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113043,
@@ -4201,7 +4379,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Shouki no Kami, the Prodigal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113044,
@@ -4209,7 +4392,10 @@
       "icon": "UI_ItemIcon_113044",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104151
+      ]
     },
     {
       "id": 113045,
@@ -4217,7 +4403,14 @@
       "icon": "UI_ItemIcon_113045",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104131,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113046,
@@ -4226,7 +4419,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Guardian of Apep's Oasis",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113047,
@@ -4235,7 +4431,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Guardian of Apep's Oasis",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113048,
@@ -4244,7 +4443,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Guardian of Apep's Oasis",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113049,
@@ -4252,7 +4454,11 @@
       "icon": "UI_ItemIcon_113049",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104151,
+        104171
+      ]
     },
     {
       "id": 113050,
@@ -4260,7 +4466,10 @@
       "icon": "UI_ItemIcon_113050",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113051,
@@ -4268,7 +4477,10 @@
       "icon": "UI_ItemIcon_113051",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113052,
@@ -4276,7 +4488,10 @@
       "icon": "UI_ItemIcon_113052",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113053,
@@ -4284,7 +4499,10 @@
       "icon": "UI_ItemIcon_113053",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113054,
@@ -4293,7 +4511,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "All-Devouring Narwhal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113055,
@@ -4302,7 +4523,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "All-Devouring Narwhal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113056,
@@ -4311,7 +4535,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "All-Devouring Narwhal",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113057,
@@ -4319,7 +4546,10 @@
       "icon": "UI_ItemIcon_113057",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113058,
@@ -4327,7 +4557,11 @@
       "icon": "UI_ItemIcon_113058",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104151
+      ]
     },
     {
       "id": 113059,
@@ -4335,7 +4569,11 @@
       "icon": "UI_ItemIcon_113059",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104171
+      ]
     },
     {
       "id": 113060,
@@ -4344,7 +4582,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Knave",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113061,
@@ -4353,7 +4594,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Knave",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113062,
@@ -4362,7 +4606,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Knave",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113064,
@@ -4370,7 +4617,10 @@
       "icon": "UI_ItemIcon_113064",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113065,
@@ -4378,7 +4628,10 @@
       "icon": "UI_ItemIcon_113065",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104131
+      ]
     },
     {
       "id": 113066,
@@ -4386,7 +4639,10 @@
       "icon": "UI_ItemIcon_113066",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113067,
@@ -4394,7 +4650,12 @@
       "icon": "UI_ItemIcon_113067",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141,
+        104151
+      ]
     },
     {
       "id": 113068,
@@ -4403,7 +4664,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Lord of Eroded Primal Fire",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113069,
@@ -4412,7 +4676,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Lord of Eroded Primal Fire",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113070,
@@ -4421,7 +4688,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Lord of Eroded Primal Fire",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111
+      ]
     },
     {
       "id": 113071,
@@ -4429,7 +4699,11 @@
       "icon": "UI_ItemIcon_113071",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104151,
+        104161
+      ]
     },
     {
       "id": 113072,
@@ -4437,7 +4711,11 @@
       "icon": "UI_ItemIcon_113072",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141
+      ]
     },
     {
       "id": 113073,
@@ -4446,7 +4724,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Ascended King",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141
+      ]
     },
     {
       "id": 113074,
@@ -4455,7 +4738,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Ascended King",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141
+      ]
     },
     {
       "id": 113075,
@@ -4464,7 +4752,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Ascended King",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104121,
+        104141
+      ]
     },
     {
       "id": 113076,
@@ -4472,7 +4765,10 @@
       "icon": "UI_ItemIcon_113076",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121
+      ]
     },
     {
       "id": 113077,
@@ -4480,7 +4776,10 @@
       "icon": "UI_ItemIcon_113077",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141
+      ]
     },
     {
       "id": 113078,
@@ -4488,7 +4787,11 @@
       "icon": "UI_ItemIcon_113078",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104131
+      ]
     },
     {
       "id": 113079,
@@ -4496,7 +4799,12 @@
       "icon": "UI_ItemIcon_113079",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104131,
+        104161
+      ]
     },
     {
       "id": 113080,
@@ -4504,7 +4812,11 @@
       "icon": "UI_ItemIcon_113080",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 113081,
@@ -4513,7 +4825,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Doctor",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113082,
@@ -4522,7 +4839,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Doctor",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113083,
@@ -4531,7 +4853,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "The Doctor",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113084,
@@ -4539,7 +4866,12 @@
       "icon": "UI_ItemIcon_113084",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141,
+        104171
+      ]
     },
     {
       "id": 113085,
@@ -4547,7 +4879,10 @@
       "icon": "UI_ItemIcon_113085",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113086,
@@ -4555,7 +4890,10 @@
       "icon": "UI_ItemIcon_113086",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104171
+      ]
     },
     {
       "id": 113087,
@@ -4564,7 +4902,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Il Dottore",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113088,
@@ -4573,7 +4916,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Il Dottore",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113089,
@@ -4582,7 +4930,12 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Il Dottore",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104141,
+        104161
+      ]
     },
     {
       "id": 113090,
@@ -4590,7 +4943,11 @@
       "icon": "UI_ItemIcon_113090",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 113091,
@@ -4598,7 +4955,11 @@
       "icon": "UI_ItemIcon_113091",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104141,
+        104151
+      ]
     },
     {
       "id": 113092,
@@ -4606,7 +4967,10 @@
       "icon": "UI_ItemIcon_113092",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113093,
@@ -4614,7 +4978,11 @@
       "icon": "UI_ItemIcon_113093",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104121,
+        104141
+      ]
     },
     {
       "id": 113094,
@@ -4623,7 +4991,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Matrix of Eternally Transcendent Algorithms",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113095,
@@ -4632,7 +5003,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Matrix of Eternally Transcendent Algorithms",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113096,
@@ -4641,7 +5015,10 @@
       "rarity": 5,
       "kind": "weekly_boss",
       "group": "Matrix of Eternally Transcendent Algorithms",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104161
+      ]
     },
     {
       "id": 113097,
@@ -4649,7 +5026,11 @@
       "icon": "UI_ItemIcon_113097",
       "rarity": 4,
       "kind": "world_boss",
-      "rank": 11101
+      "rank": 11101,
+      "boss_gems": [
+        104111,
+        104161
+      ]
     },
     {
       "id": 114001,
@@ -121852,6 +122233,34 @@
         "UI_RelicIcon_15003_1",
         "UI_RelicIcon_15003_3"
       ]
+    }
+  ],
+  "char_extra_levels": [
+    {
+      "from": 90,
+      "to": 95,
+      "cost": {
+        "mora": 0,
+        "items": [
+          [
+            104300,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "from": 95,
+      "to": 100,
+      "cost": {
+        "mora": 0,
+        "items": [
+          [
+            104300,
+            2
+          ]
+        ]
+      }
     }
   ]
 }
