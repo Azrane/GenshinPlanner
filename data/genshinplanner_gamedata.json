@@ -2,7 +2,7 @@
   "schema": 1,
   "game_version": "7.3.0",
   "source_commit": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce",
-  "built": 1797911564,
+  "built": 1798084147,
   "materials": [
     {
       "id": 202,
@@ -2337,7 +2337,7 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 0,
-      "group": "Chaos Relics",
+      "group": "Ruin Machine Chaos Parts",
       "rank": 10108
     },
     {
@@ -2348,7 +2348,7 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 1,
-      "group": "Chaos Relics",
+      "group": "Ruin Machine Chaos Parts",
       "rank": 10108
     },
     {
@@ -2359,7 +2359,7 @@
       "kind": "elite_drop",
       "family": 112023,
       "tier": 2,
-      "group": "Chaos Relics",
+      "group": "Ruin Machine Chaos Parts",
       "rank": 10108
     },
     {
@@ -2601,7 +2601,7 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 0,
-      "group": "Chaos Relics",
+      "group": "Ruin Sentinel Chaos Parts",
       "rank": 10116
     },
     {
@@ -2612,7 +2612,7 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 1,
-      "group": "Chaos Relics",
+      "group": "Ruin Sentinel Chaos Parts",
       "rank": 10116
     },
     {
@@ -2623,7 +2623,7 @@
       "kind": "elite_drop",
       "family": 112047,
       "tier": 2,
-      "group": "Chaos Relics",
+      "group": "Ruin Sentinel Chaos Parts",
       "rank": 10116
     },
     {
