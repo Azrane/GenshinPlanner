@@ -4,7 +4,15 @@
 The timeline is a JavaScript file; it is read as text (never run): each event is a flat
 object literal with string fields. Times are kept as written there: server time when
 "server_time" is true (each region's own clock), otherwise UTC+8.
+
+Each event's picture is saved once into icons/ as a PNG of at most 320x180, whole (never
+cropped), named Event_<12 hex digits of the picture's file name>. The app downloads it
+like any other icon. Needs Pillow.
 """
+import hashlib
+import io
+import os
+import urllib.parse
 import json
 import re
 import sys
@@ -13,6 +21,9 @@ import urllib.request
 SRC = "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/src/data/timeline.js"
 OUT = "data/genshinplanner_events.json"
 STR = r"""'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|`((?:[^`\\]|\\.)*)`"""
+IMG_BASE = "https://raw.githubusercontent.com/MadeBaruna/paimon-moe/main/static/images/events/"
+ICONS = "icons"
+THUMB = (320, 180)
 TIME = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$")
 
 
@@ -22,6 +33,30 @@ def field(obj: str, key: str):
         return None
     raw = next(g for g in m.groups() if g is not None)
     return re.sub(r"\\(.)", r"\1", raw)
+
+
+def picture(image: str):
+    """Saves the event's picture as icons/Event_<hash>.png once; returns its icon name."""
+    if not image or "/" in image or image.startswith("."):
+        return None
+    name = "Event_" + hashlib.sha1(image.encode("utf-8")).hexdigest()[:12]
+    path = os.path.join(ICONS, name + ".png")
+    if os.path.exists(path):
+        return name
+    try:
+        from PIL import Image
+        with urllib.request.urlopen(IMG_BASE + urllib.parse.quote(image), timeout=60) as r:
+            im = Image.open(io.BytesIO(r.read()))
+            im.load()
+        im = im.convert("RGB")
+        im.thumbnail(THUMB, Image.LANCZOS)
+        os.makedirs(ICONS, exist_ok=True)
+        im.save(path, "PNG")
+        print(f"{path}: {im.size[0]}x{im.size[1]} from {image}")
+        return name
+    except Exception as e:  # a missing picture never stops the event list
+        print(f"No picture for {image}: {e}", file=sys.stderr)
+        return None
 
 
 def main() -> int:
@@ -42,6 +77,9 @@ def main() -> int:
         url = field(obj, "url")
         if url and url.startswith("https://"):
             e["url"] = url
+        icon = picture(field(obj, "image"))
+        if icon:
+            e["icon"] = icon
         events.append(e)
     if len(events) < 10:
         print(f"Only {len(events)} events found: the timeline's format may have changed.", file=sys.stderr)
